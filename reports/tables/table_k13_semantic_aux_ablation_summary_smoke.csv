@@ -1,0 +1,4 @@
+keyframe_variant,semantic_variant,model,seed,folds,alarm_detected,false_alarms,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,miss_upper95,false_alarm_upper95,p0_score,p0_detected,missed_alarm_events
+saliency_k8,event_only,tcn,0,1,1/1,10/10,1.000000,1.000000,0.500000,0.166667,0.950000,1.000000,0.789371,yes,
+saliency_k8,human_semantic_aux,tcn,0,1,1/1,10/10,1.000000,1.000000,0.500000,0.166667,0.950000,1.000000,0.750740,yes,
+saliency_k8,shuffled_semantic_aux,tcn,0,1,1/1,10/10,1.000000,1.000000,0.500000,0.166667,0.950000,1.000000,0.752325,yes,

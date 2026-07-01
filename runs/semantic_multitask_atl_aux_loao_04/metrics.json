@@ -1,0 +1,14 @@
+{
+  "run_dir": "runs\\semantic_multitask_atl_aux_loao_04",
+  "mode": "semantic_aux",
+  "model": "cnn",
+  "device": "cuda",
+  "train_events": 131,
+  "val_events": 41,
+  "train_semantic_events": 44,
+  "val_semantic_events": 7,
+  "semantic_gold_events_total": 63,
+  "best_val_loss": 0.16738139589627585,
+  "best_checkpoint": "runs\\semantic_multitask_atl_aux_loao_04\\best.pt",
+  "semantic_loss_weight": 0.2
+}

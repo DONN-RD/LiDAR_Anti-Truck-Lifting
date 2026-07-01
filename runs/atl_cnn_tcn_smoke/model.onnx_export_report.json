@@ -1,0 +1,19 @@
+{
+  "run_dir": "runs\\atl_cnn_tcn_smoke",
+  "checkpoint": "best.pt",
+  "onnx": "runs\\atl_cnn_tcn_smoke\\model.onnx",
+  "model": "cnn_tcn",
+  "window_len": 32,
+  "input_shape_x": [
+    1,
+    32,
+    720
+  ],
+  "input_shape_heights": [
+    1,
+    32
+  ],
+  "parameters": 70241,
+  "model_size_mb": 0.2730884552001953,
+  "opset": 17
+}

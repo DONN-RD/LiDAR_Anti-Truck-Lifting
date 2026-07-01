@@ -1,0 +1,45 @@
+# Semantic Multi-task ATL Evaluation
+
+- Run directory: `runs\k12_keyframe_ablation_uniform_k5_tcn_seed0_fold05`
+- Checkpoint: `runs\k12_keyframe_ablation_uniform_k5_tcn_seed0_fold05\best.pt`
+- Split: `test`
+- Mode: `semantic_aux`
+- Event model: `tcn`
+- Expected keyframes: 5
+- Test events: 41
+- Test semantic-gold events: 12
+
+## Event Metrics: All Test Events
+
+- Threshold: 0.500
+- Alarm recall: 1.0000
+- Safe false alarm rate: 0.0000
+- Balanced accuracy: 1.0000
+- F1: 1.0000
+- AUROC: 1.0000
+- AUPRC: 1.0000
+- Confusion TP/FP/TN/FN: 1/0/40/0
+
+## Event Metrics: Semantic-Gold Test Subset
+
+- Threshold: 0.500
+- Alarm recall: 1.0000
+- Safe false alarm rate: 0.0000
+- Balanced accuracy: 1.0000
+- F1: 1.0000
+- AUROC: 1.0000
+- AUPRC: 1.0000
+- Confusion TP/FP/TN/FN: 1/0/11/0
+
+## Beam-Level Semantic Auxiliary Head
+
+- Semantic gold keyframes evaluated: 60
+- Accuracy: 0.9150
+- Macro F1: 0.6372
+- Mean IoU: 0.5687
+
+## Boundary
+
+- This is event-level ATL classification with optional beam-level auxiliary supervision.
+- Beam semantic metrics are single-line LiDAR profile labels, not 3D instance segmentation.
+- The semantic-gold subset covers only confirmed keyframes, so all-event and semantic-subset metrics are reported separately.

@@ -1,0 +1,23 @@
+{
+  "config": "configs/paths.yaml",
+  "split": "processed\\splits\\k11_saliency_loao\\seed0\\fold08_split.csv",
+  "index": "processed\\ablation_indices\\atl_keyframe_index_saliency_k5.csv",
+  "gold": "<REPO_ROOT>/labels/gold_label_tasks_human_confirmed.jsonl",
+  "run_name": "k12_keyframe_ablation_saliency_k5_tcn_seed0_fold08",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "seed": 0,
+  "epochs": 120,
+  "max_steps": null,
+  "batch_size": 16,
+  "lr": 0.001,
+  "hidden": 64,
+  "latent": 128,
+  "expected_keyframes": 5,
+  "semantic_loss_weight": 0.2,
+  "event_weight_table": null,
+  "event_weight_column": "sample_weight",
+  "limit_train_events_per_class": null,
+  "num_workers": 0,
+  "device": "auto"
+}

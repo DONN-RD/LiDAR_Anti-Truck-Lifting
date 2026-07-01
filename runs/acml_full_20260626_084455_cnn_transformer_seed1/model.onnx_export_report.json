@@ -1,0 +1,19 @@
+{
+  "run_dir": "runs\\acml_full_20260626_084455_cnn_transformer_seed1",
+  "checkpoint": "best.pt",
+  "onnx": "runs\\acml_full_20260626_084455_cnn_transformer_seed1\\model.onnx",
+  "model": "cnn_transformer",
+  "window_len": 32,
+  "input_shape_x": [
+    1,
+    32,
+    720
+  ],
+  "input_shape_heights": [
+    1,
+    32
+  ],
+  "parameters": 212033,
+  "model_size_mb": 0.8398723602294922,
+  "opset": 17
+}

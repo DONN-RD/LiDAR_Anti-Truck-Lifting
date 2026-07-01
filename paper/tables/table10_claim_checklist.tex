@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{lll}
+\toprule
+claim & status & evidence \\
+\midrule
+saliency\_k8 recovers P0 under full LOAO K12 & supported & table4\_k12\_keyframe\_ablation.csv \\
+K14 layered policy preserves notification recall with lower false-stop operating point & supported\_development & table6\_k14\_risk\_operating\_policy.csv \\
+current semantic auxiliary labels cause saliency\_k8 gain & not\_supported & table5\_k13\_semantic\_aux\_ablation.csv \\
+model is robust to perturbations & not\_supported & table7\_k15\_robustness.csv \\
+few-shot training is stable enough to replace full LOAO evidence & not\_supported & table8\_k16\_fewshot.csv \\
+ONNX FP32 CPU latency and size are reportable & supported & table9\_k17\_deployment.csv \\
+ONNX INT8 QLinear CPU latency is reportable for this run & supported & table9\_k17\_deployment.csv \\
+FP16 speedup is reportable & not\_supported & table9\_k17\_deployment.csv \\
+field-certified 0.001 false-alarm risk & not\_supported & no field trial; exact risk bounds only \\
+replay/live equivalence & not\_supported & domain-gap protocol only \\
+\bottomrule
+\end{tabular}
+\caption{Claim boundary checklist}
+\label{tab:claims}
+\end{table}

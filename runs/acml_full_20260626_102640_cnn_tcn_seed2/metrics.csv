@@ -1,0 +1,2 @@
+threshold,tp,fp,tn,fn,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,auroc,auprc,device,checkpoint,eval_rows
+0.5,3,2,38,0,1.0,0.05,0.975,0.75,0.9833333333333333,0.8055555555555556,cuda,<REPO_ROOT>\runs\acml_full_20260626_102640_cnn_tcn_seed2\best.pt,43

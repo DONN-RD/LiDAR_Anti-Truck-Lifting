@@ -1,0 +1,6 @@
+item,value
+synthetic_rows,8
+bad_files,0
+class_counts,"{'alarm': 4, 'safe': 4}"
+method_counts,{'physics_counterfactual_shift_gap_noise': 8}
+shape_counts,"{'(5, 720)': 8}"

@@ -1,0 +1,19 @@
+{
+  "run_dir": "runs\\acml_full_20260626_084455_ours_sem_motion_seed0",
+  "checkpoint": "best.pt",
+  "onnx": "runs\\acml_full_20260626_084455_ours_sem_motion_seed0\\model.onnx",
+  "model": "ours_sem_motion",
+  "window_len": 32,
+  "input_shape_x": [
+    1,
+    32,
+    720
+  ],
+  "input_shape_heights": [
+    1,
+    32
+  ],
+  "parameters": 277697,
+  "model_size_mb": 1.0615596771240234,
+  "opset": 17
+}

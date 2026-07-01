@@ -1,0 +1,4 @@
+policy,runs,alarm_recall_mean,alarm_recall_std,safe_false_alarm_rate_mean,safe_false_alarm_rate_std,balanced_accuracy_mean,balanced_accuracy_std,f1_mean,f1_std,auprc_mean,auprc_std,semantic_macro_f1_mean,semantic_macro_f1_std
+event_only_default05,5,1.000000,0.000000,0.020000,0.020917,0.990000,0.010458,0.892857,0.107143,0.983333,0.037268,,
+semantic_aux_default05,5,1.000000,0.000000,0.015000,0.022361,0.992500,0.011180,0.921429,0.114062,0.983333,0.037268,0.507386,0.053028
+semantic_confirm_event05_aux_margin,5,0.866667,0.182574,0.010000,0.022361,0.928333,0.087321,0.870000,0.120416,,,,

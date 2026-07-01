@@ -1,0 +1,19 @@
+mode: "full"
+seed_list: [0, 1, 2]
+num_workers: 0
+fold_limit: null
+safe_test_per_fold: 40
+safe_val_per_fold: 40
+alarm_val_per_fold: 2
+epochs: 120
+max_steps: null
+batch_size: 16
+lr: 0.001
+weight_decay: 0.0001
+model_list: ["tcn", "cnn"]
+keyframe_source: "saliency"
+semantic_aux_weight: 0.2
+semantic_ignore_index: -100
+threshold: 0.5
+bootstrap: 1000
+device: "auto"

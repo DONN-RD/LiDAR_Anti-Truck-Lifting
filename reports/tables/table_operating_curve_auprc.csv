@@ -1,0 +1,46 @@
+method,family,seed,auprc
+acml_full_20260626_102640_classical_rf_seed0,Classical RF,0,0.8333333333333333
+acml_full_20260626_102640_classical_rf_seed1,Classical RF,1,0.8333333333333333
+acml_full_20260626_102640_classical_rf_seed2,Classical RF,2,0.6388888888888888
+acml_full_20260626_102640_classical_rf_seed3,Classical RF,3,0.7555555555555555
+acml_full_20260626_102640_classical_rf_seed4,Classical RF,4,1.0
+acml_full_20260626_102640_cnn1d_seed0,ATL CNN1D,0,1.0
+acml_full_20260626_102640_cnn1d_seed1,ATL CNN1D,1,1.0
+acml_full_20260626_102640_cnn1d_seed2,ATL CNN1D,2,0.8666666666666667
+acml_full_20260626_102640_cnn1d_seed3,ATL CNN1D,3,0.8666666666666667
+acml_full_20260626_102640_cnn1d_seed4,ATL CNN1D,4,1.0
+acml_full_20260626_102640_cnn_tcn_seed0,ATL TCN,0,1.0
+acml_full_20260626_102640_cnn_tcn_seed1,ATL TCN,1,0.8666666666666667
+acml_full_20260626_102640_cnn_tcn_seed2,ATL TCN,2,0.8055555555555556
+acml_full_20260626_102640_cnn_tcn_seed3,ATL TCN,3,0.9166666666666666
+acml_full_20260626_102640_cnn_tcn_seed4,ATL TCN,4,1.0
+acml_full_20260626_102640_cnn_transformer_seed0,ATL Transformer,0,1.0
+acml_full_20260626_102640_cnn_transformer_seed1,ATL Transformer,1,1.0
+acml_full_20260626_102640_cnn_transformer_seed2,ATL Transformer,2,0.8666666666666667
+acml_full_20260626_102640_cnn_transformer_seed3,ATL Transformer,3,0.47619047619047616
+acml_full_20260626_102640_cnn_transformer_seed4,ATL Transformer,4,1.0
+acml_full_20260626_102640_frog_ssl_cnn1d_seed0,FROG SSL + CNN1D,0,1.0
+acml_full_20260626_102640_frog_ssl_cnn1d_seed1,FROG SSL + CNN1D,1,1.0
+acml_full_20260626_102640_frog_ssl_cnn1d_seed2,FROG SSL + CNN1D,2,0.9166666666666666
+acml_full_20260626_102640_frog_ssl_cnn1d_seed3,FROG SSL + CNN1D,3,0.8055555555555556
+acml_full_20260626_102640_frog_ssl_cnn1d_seed4,FROG SSL + CNN1D,4,1.0
+acml_full_20260626_102640_frog_ssl_cnn_tcn_seed0,FROG SSL + TCN,0,0.8095238095238095
+acml_full_20260626_102640_frog_ssl_cnn_tcn_seed1,FROG SSL + TCN,1,1.0
+acml_full_20260626_102640_frog_ssl_cnn_tcn_seed2,FROG SSL + TCN,2,0.9166666666666666
+acml_full_20260626_102640_frog_ssl_cnn_tcn_seed3,FROG SSL + TCN,3,0.8666666666666667
+acml_full_20260626_102640_frog_ssl_cnn_tcn_seed4,FROG SSL + TCN,4,1.0
+acml_full_20260626_102640_frog_ssl_cnn_transformer_seed0,FROG SSL + Transformer,0,1.0
+acml_full_20260626_102640_frog_ssl_cnn_transformer_seed1,FROG SSL + Transformer,1,0.7777777777777778
+acml_full_20260626_102640_frog_ssl_cnn_transformer_seed2,FROG SSL + Transformer,2,0.5333333333333333
+acml_full_20260626_102640_frog_ssl_cnn_transformer_seed3,FROG SSL + Transformer,3,0.5555555555555556
+acml_full_20260626_102640_frog_ssl_cnn_transformer_seed4,FROG SSL + Transformer,4,1.0
+acml_full_20260626_102640_ours_sem_motion_seed0,Ours semantic-motion,0,0.8666666666666667
+acml_full_20260626_102640_ours_sem_motion_seed1,Ours semantic-motion,1,1.0
+acml_full_20260626_102640_ours_sem_motion_seed2,Ours semantic-motion,2,0.9166666666666666
+acml_full_20260626_102640_ours_sem_motion_seed3,Ours semantic-motion,3,0.8055555555555556
+acml_full_20260626_102640_ours_sem_motion_seed4,Ours semantic-motion,4,1.0
+acml_full_20260626_102640_rule_seed0,Rule baseline,0,0.4111111111111111
+acml_full_20260626_102640_rule_seed1,Rule baseline,1,0.54
+acml_full_20260626_102640_rule_seed2,Rule baseline,2,0.5138888888888888
+acml_full_20260626_102640_rule_seed3,Rule baseline,3,0.4777777777777778
+acml_full_20260626_102640_rule_seed4,Rule baseline,4,0.5333333333333333

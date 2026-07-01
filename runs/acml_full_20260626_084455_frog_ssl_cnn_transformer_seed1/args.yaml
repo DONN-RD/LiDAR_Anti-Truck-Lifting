@@ -1,0 +1,13 @@
+config: "configs\\paths.yaml"
+split: "<REPO_ROOT>\\processed\\splits\\seed0_split.csv"
+model: "frog_ssl_cnn_transformer"
+pretrained: "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+seed: 1
+epochs: 120
+max_steps: null
+batch_size: 32
+window_len: 32
+limit_events_per_class: null
+lr: 0.001
+run_name: "acml_full_20260626_084455_frog_ssl_cnn_transformer_seed1"
+num_workers: 0

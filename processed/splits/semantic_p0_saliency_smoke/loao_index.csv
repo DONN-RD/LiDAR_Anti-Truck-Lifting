@@ -1,0 +1,2 @@
+loao_id,heldout_alarm,val_alarm,split_path,train_alarm,val_alarm_count,test_alarm,train_safe,val_safe,test_safe
+00,alarm:portatl_alarm_0001,alarm:portatl_alarm_0002,processed\splits\semantic_p0_saliency_smoke\loao_00_split.csv,11,1,1,120,40,40

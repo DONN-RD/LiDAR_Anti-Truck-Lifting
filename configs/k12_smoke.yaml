@@ -1,0 +1,18 @@
+mode: "smoke"
+seed_list: [0]
+num_workers: 0
+fold_limit: 1
+safe_test_per_fold: 10
+safe_val_per_fold: 10
+alarm_val_per_fold: 1
+epochs: 1
+max_steps: 20
+batch_size: 4
+lr: 0.001
+weight_decay: 0.0001
+model_list: ["tcn"]
+k12_keyframe_variants: ["fixed_k5", "saliency_k5", "saliency_k8", "saliency_window_k12"]
+semantic_aux_weight: 0.2
+threshold: 0.5
+bootstrap: 32
+device: "auto"

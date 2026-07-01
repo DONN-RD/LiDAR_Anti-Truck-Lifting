@@ -1,0 +1,7 @@
+table,role,path
+table_acml_dataset_protocol_v4,dataset_protocol,paper/tables/acml_cs_v4/table_acml_dataset_protocol_v4.tex
+table_acml_evidence_boundary_v4,evidence_boundary,paper/tables/acml_cs_v4/table_acml_evidence_boundary_v4.tex
+table_acml_keyframe_ablation_v4,keyframe_ablation,paper/tables/acml_cs_v4/table_acml_keyframe_ablation_v4.tex
+table_acml_controls_limits_v4,controls_limits,paper/tables/acml_cs_v4/table_acml_controls_limits_v4.tex
+table_acml_policy_v4,policy,paper/tables/acml_cs_v4/table_acml_policy_v4.tex
+table_acml_deployment_v4,deployment,paper/tables/acml_cs_v4/table_acml_deployment_v4.tex

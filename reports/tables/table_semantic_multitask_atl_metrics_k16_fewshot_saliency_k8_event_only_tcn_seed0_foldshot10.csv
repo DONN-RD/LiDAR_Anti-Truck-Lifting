@@ -1,0 +1,4 @@
+run_name,mode,model,scope,events,alarm_recall,safe_false_alarm_rate,balanced_accuracy,auprc
+k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot10,event_only,tcn,all_events,42,0.5,0.025,0.7375,0.8333333333333333
+k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot10,event_only,tcn,semantic_gold_events,12,0.5,0.1,0.7,0.8333333333333333
+k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot10,event_only,tcn,beam_semantics,0,,,,

@@ -1,0 +1,4 @@
+policy,loao_runs,alarm_detected,false_alarms,alarm_recall,safe_false_alarm_rate,balanced_accuracy,miss_upper95,false_alarm_upper95,miss_target_certified,far_target_certified
+event_only_default05,1,1/1,40/40,1.000000,1.000000,0.500000,0.950000,1.000000,no,no
+semantic_aux_default05,1,1/1,40/40,1.000000,1.000000,0.500000,0.950000,1.000000,no,no
+semantic_confirm_event05_aux_margin,1,0/1,5/40,0.000000,0.125000,0.437500,1.000000,0.245031,no,no

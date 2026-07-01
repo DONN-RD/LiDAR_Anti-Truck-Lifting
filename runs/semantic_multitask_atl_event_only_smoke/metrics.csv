@@ -1,0 +1,2 @@
+epoch,global_steps,train_loss,train_event_loss,train_semantic_loss,val_loss,val_event_loss,val_semantic_loss,val_alarm_recall,val_safe_false_alarm_rate,val_balanced_accuracy,val_auprc
+1,60,0.36091936826705934,0.36091936826705934,0.0,0.5262023210525513,0.5262023210525513,0.0,0.6666666666666666,0.25,0.7083333333333333,0.5083333333333333

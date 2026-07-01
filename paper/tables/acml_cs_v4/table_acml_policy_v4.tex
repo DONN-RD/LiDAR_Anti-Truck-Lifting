@@ -1,0 +1,16 @@
+\begin{table}[t]
+\begin{center}
+\caption{Operating policy thresholds and false-safe events.}\label{tab:acml-policy}
+\scriptsize
+\begin{tabular}{lcccccc}
+\toprule
+Policy & Notify th. & Stop th. & Notify recall & False notify & Stop recall & False stop \\
+\midrule
+default 0.5 & 0.500 & 0.500 & 13/13 & 18/520 & 13/13 & 18/520 \\
+recall-1 & 0.911 & 0.911 & 13/13 & 13/520 & 13/13 & 13/520 \\
+K5 stop & 0.971 & 0.971 & 11/13 & 9/520 & 11/13 & 9/520 \\
+layered & 0.911 & 0.971 & 13/13 & 13/520 & 11/13 & 9/520 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

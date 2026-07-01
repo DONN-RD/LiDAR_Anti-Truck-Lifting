@@ -1,0 +1,42 @@
+{
+  "run_dir": "runs\\k16_fewshot_saliency_k8_event_only_tcn_seed1_foldshot12",
+  "checkpoint": "runs\\k16_fewshot_saliency_k8_event_only_tcn_seed1_foldshot12\\best.pt",
+  "split": "val",
+  "mode": "event_only",
+  "model": "tcn",
+  "events": 40,
+  "semantic_gold_events": 9,
+  "semantic_gold_keyframes": 0,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 0,
+    "fp": 0,
+    "tn": 40,
+    "fn": 0,
+    "alarm_recall": null,
+    "safe_false_alarm_rate": 0.0,
+    "balanced_accuracy": null,
+    "f1": 0.0,
+    "auroc": null,
+    "auprc": null
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 0,
+    "fp": 0,
+    "tn": 9,
+    "fn": 0,
+    "alarm_recall": null,
+    "safe_false_alarm_rate": 0.0,
+    "balanced_accuracy": null,
+    "f1": 0.0,
+    "auroc": null,
+    "auprc": null
+  },
+  "semantic_metrics": {
+    "accuracy": null,
+    "macro_f1": null,
+    "mean_iou": null
+  },
+  "expected_keyframes": 8
+}

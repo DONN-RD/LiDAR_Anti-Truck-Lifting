@@ -1,0 +1,12 @@
+{
+  "config": "configs\\paths.yaml",
+  "seed": 0,
+  "limit_scans": 2048,
+  "epochs": 1,
+  "max_steps": 20,
+  "batch_size": 8,
+  "lr": 0.001,
+  "mask_ratio": 0.15,
+  "run_name": "frog_ssl_smoke",
+  "num_workers": 0
+}

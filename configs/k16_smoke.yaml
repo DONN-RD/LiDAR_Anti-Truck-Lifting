@@ -1,0 +1,15 @@
+mode: "smoke"
+seed_list: [0]
+num_workers: 0
+alarm_shots: [5]
+safe_test_per_split: 20
+safe_val_per_split: 20
+alarm_val_per_split: 1
+epochs: 1
+max_steps: 20
+batch_size: 4
+lr: 0.001
+model_list: ["tcn"]
+mode_list: ["event_only"]
+threshold: 0.5
+device: "auto"

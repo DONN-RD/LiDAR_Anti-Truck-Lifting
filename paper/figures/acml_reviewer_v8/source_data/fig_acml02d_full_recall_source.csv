@@ -1,0 +1,6 @@
+variant,model,seed,threshold,alarm_detected,false_alarms,alarm_recall,safe_false_alarm_rate,balanced_accuracy,false_alarm_count
+fixed_k5,tcn,0,0.034051213,13/13,92/520,1.0,0.176923077,0.911538462,92.0
+uniform_k5,tcn,0,0.030429628,13/13,130/520,1.0,0.25,0.875,130.0
+saliency_k5,tcn,0,0.218856648,13/13,24/520,1.0,0.046153846,0.976923077,24.0
+saliency_k8,tcn,0,0.911110818,13/13,13/520,1.0,0.025,0.9875,13.0
+saliency_window_k12,tcn,0,0.008694468,13/13,272/520,1.0,0.523076923,0.738461538,272.0

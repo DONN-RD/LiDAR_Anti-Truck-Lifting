@@ -1,0 +1,6 @@
+seed,min_val_alarm_semantic_score,max_val_safe_semantic_score,semantic_val_separable,semantic_margin_threshold
+0,0.961911,0.963869,no,0.961911
+1,0.994727,0.917277,yes,0.956002
+2,0.999280,0.041057,yes,0.520168
+3,0.946866,0.999569,no,0.946866
+4,0.971400,0.993170,no,0.971400

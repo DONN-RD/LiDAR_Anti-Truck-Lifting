@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{lllllllllllllllll}
+\toprule
+keyframe\_variant & semantic\_variant & model & seed & folds & alarm\_detected & false\_alarms & alarm\_recall & safe\_false\_alarm\_rate & balanced\_accuracy & f1 & miss\_upper95 & false\_alarm\_upper95 & p0\_score & p0\_detected & missed\_alarm\_events & source\_table \\
+\midrule
+saliency\_k8 & event\_only & tcn & 0 & 13 & 13/13 & 31/520 & 1.000000 & 0.059615 & 0.970192 & 0.456140 & 0.205817 & 0.079612 & 0.698504 & yes &  & reports/tables/table\_k13\_semantic\_aux\_ablation\_summary.csv \\
+saliency\_k8 & human\_semantic\_aux & tcn & 0 & 13 & 11/13 & 18/520 & 0.846154 & 0.034615 & 0.905769 & 0.523810 & 0.410099 & 0.050900 & 0.020233 & no & alarm:LidarData\_20250409\_082041;alarm:LidarData\_20250412\_090226 & reports/tables/table\_k13\_semantic\_aux\_ablation\_summary.csv \\
+saliency\_k8 & shuffled\_semantic\_aux & tcn & 0 & 13 & 12/13 & 20/520 & 0.923077 & 0.038462 & 0.942308 & 0.533333 & 0.316340 & 0.055400 & 0.066258 & no & alarm:LidarData\_20250409\_082041 & reports/tables/table\_k13\_semantic\_aux\_ablation\_summary.csv \\
+\bottomrule
+\end{tabular}
+\caption{K13 semantic auxiliary ablation}
+\label{tab:k13}
+\end{table}

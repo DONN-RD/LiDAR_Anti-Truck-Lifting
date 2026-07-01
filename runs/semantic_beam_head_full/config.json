@@ -1,0 +1,17 @@
+{
+  "config": "configs/paths.yaml",
+  "gold": "labels\\gold_label_tasks_human_confirmed.jsonl",
+  "index": "processed\\atl_keyframe_index.csv",
+  "run_name": "semantic_beam_head_full",
+  "model": "cnn",
+  "seed": 0,
+  "epochs": 50,
+  "batch_size": 16,
+  "lr": 0.001,
+  "hidden": 64,
+  "limit_events": null,
+  "max_steps": null,
+  "num_workers": 0,
+  "device": "auto",
+  "no_position_channel": false
+}

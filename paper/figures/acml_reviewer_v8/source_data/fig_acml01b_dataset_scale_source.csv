@@ -1,0 +1,4 @@
+dataset,class,events,total_source_frames,mean_source_frames,keyframes_per_event,num_bins,source_table
+ATL saliency_k8 event index,alarm,13.0,7579,583.0,8.0,720.0,processed/ablation_indices/atl_keyframe_index_saliency_k8.csv
+ATL saliency_k8 event index,safe,200.0,12836,64.18,8.0,720.0,processed/ablation_indices/atl_keyframe_index_saliency_k8.csv
+FROG full,unlabeled,,170484,,,,reports/tables/table1_dataset.csv

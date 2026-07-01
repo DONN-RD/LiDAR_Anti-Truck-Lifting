@@ -1,0 +1,9 @@
+seed,policy,n,n_alarm,n_safe,notification_recall,miss_rate_at_notification_layer,false_notification_rate,false_stop_rate,unknown_rate,alarm_stop_precision,alarm_stop_count
+0,cnn1d_only,43,3,40,1.0,0.0,0.0,0.0,0.0,1.0,3
+0,semantic_motion_only,43,3,40,1.0,0.0,0.0,0.0,0.0,1.0,3
+0,rule_only,43,3,40,1.0,0.0,0.575,0.0,0.0,0.0,0
+0,cnn1d_or_rule,43,3,40,1.0,0.0,0.575,0.0,0.0,1.0,3
+0,cnn1d_or_semantic_motion,43,3,40,1.0,0.0,0.0,0.0,0.0,1.0,3
+0,cnn1d_or_semantic_motion_or_rule,43,3,40,1.0,0.0,0.575,0.0,0.0,1.0,3
+0,low_cnn1d_semantic_motion_confirmation,43,3,40,1.0,0.0,0.0,0.0,0.0,1.0,3
+0,low_cnn1d_rule_confirmation,43,3,40,1.0,0.0,0.0,0.0,0.0,0.0,0

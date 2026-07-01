@@ -1,0 +1,41 @@
+{
+  "run_dir": "runs\\k11_saliency_loao_tcn_seed2_fold00",
+  "checkpoint": "runs\\k11_saliency_loao_tcn_seed2_fold00\\best.pt",
+  "split": "val",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "events": 42,
+  "semantic_gold_events": 14,
+  "semantic_gold_keyframes": 70,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 2,
+    "fp": 2,
+    "tn": 38,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.05,
+    "balanced_accuracy": 0.975,
+    "f1": 0.6666666666666666,
+    "auroc": 0.95,
+    "auprc": 0.41666666666666663
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 2,
+    "fp": 1,
+    "tn": 11,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.08333333333333333,
+    "balanced_accuracy": 0.9583333333333333,
+    "f1": 0.8,
+    "auroc": 0.9166666666666666,
+    "auprc": 0.5833333333333333
+  },
+  "semantic_metrics": {
+    "accuracy": 0.8639285714285714,
+    "macro_f1": 0.5772246247422211,
+    "mean_iou": 0.49965832213320344
+  }
+}

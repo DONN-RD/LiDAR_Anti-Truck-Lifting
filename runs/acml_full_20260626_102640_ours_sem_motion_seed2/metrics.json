@@ -1,0 +1,16 @@
+{
+  "threshold": 0.5,
+  "tp": 3,
+  "fp": 2,
+  "tn": 38,
+  "fn": 0,
+  "alarm_recall": 1.0,
+  "safe_false_alarm_rate": 0.05,
+  "balanced_accuracy": 0.975,
+  "f1": 0.75,
+  "auroc": 0.9916666666666667,
+  "auprc": 0.9166666666666665,
+  "device": "cuda",
+  "checkpoint": "<REPO_ROOT>\\runs\\acml_full_20260626_102640_ours_sem_motion_seed2\\best.pt",
+  "eval_rows": 43
+}

@@ -1,0 +1,41 @@
+{
+  "run_dir": "runs\\semantic_multitask_atl_aux_loao_hard_weight_05",
+  "checkpoint": "runs\\semantic_multitask_atl_aux_loao_hard_weight_05\\best.pt",
+  "split": "val",
+  "mode": "semantic_aux",
+  "model": "cnn",
+  "events": 41,
+  "semantic_gold_events": 13,
+  "semantic_gold_keyframes": 65,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 1,
+    "fp": 1,
+    "tn": 39,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.025,
+    "balanced_accuracy": 0.9875,
+    "f1": 0.6666666666666666,
+    "auroc": 0.975,
+    "auprc": 0.5
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 1,
+    "fp": 1,
+    "tn": 11,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.08333333333333333,
+    "balanced_accuracy": 0.9583333333333333,
+    "f1": 0.6666666666666666,
+    "auroc": 0.9166666666666666,
+    "auprc": 0.5
+  },
+  "semantic_metrics": {
+    "accuracy": 0.8417948717948718,
+    "macro_f1": 0.5645154560665073,
+    "mean_iou": 0.481301216859014
+  }
+}

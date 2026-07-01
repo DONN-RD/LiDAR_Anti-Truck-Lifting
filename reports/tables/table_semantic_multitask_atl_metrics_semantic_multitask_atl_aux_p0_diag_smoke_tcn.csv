@@ -1,0 +1,4 @@
+run_name,mode,model,scope,events,alarm_recall,safe_false_alarm_rate,balanced_accuracy,auprc
+semantic_multitask_atl_aux_p0_diag_smoke_tcn,semantic_aux,tcn,all_events,41,0.0,0.05,0.475,0.058823529411764705
+semantic_multitask_atl_aux_p0_diag_smoke_tcn,semantic_aux,tcn,semantic_gold_events,11,0.0,0.1,0.45,0.16666666666666666
+semantic_multitask_atl_aux_p0_diag_smoke_tcn,semantic_aux,tcn,beam_semantics,55,,,0.29030700023103867,0.22334534023038502

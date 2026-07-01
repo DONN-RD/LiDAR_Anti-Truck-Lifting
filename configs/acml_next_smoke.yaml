@@ -1,0 +1,33 @@
+mode: "smoke"
+run_prefix: "acml_full_20260626_102640"
+limits:
+  events: 8
+  alarm_events: 13
+  safe_events: 20
+  frog_scans: 2048
+  synthetic_events: 16
+  max_steps: 20
+train:
+  epochs: 1
+  batch_size: 8
+  num_workers: 0
+  amp: false
+height:
+  validate_events: 3
+  max_manual_points: 20
+pseudo_label:
+  confidence_min: 0.8
+  key_heights_mm: [0, 300, 500, 650, 800]
+  fallback_progress: [0.0, 0.25, 0.5, 0.75, 1.0]
+gold_label:
+  include_all_alarm: true
+  hard_safe_count: 20
+synthetic:
+  enabled: true
+  methods: ["physics_counterfactual"]
+eval:
+  bootstrap: 32
+  threshold_points: 101
+deploy:
+  repeats: 50
+  batch_size: 1

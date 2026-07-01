@@ -1,0 +1,13 @@
+seed,alarm_shots,fold,split_path,train_alarm,val_alarm,test_alarm,train_safe,val_safe,test_safe
+0,5,shot05,processed\splits\k16_fewshot_saliency_k8\seed0_shot05_split.csv,5,1,7,120,40,40
+0,7,shot07,processed\splits\k16_fewshot_saliency_k8\seed0_shot07_split.csv,7,1,5,120,40,40
+0,10,shot10,processed\splits\k16_fewshot_saliency_k8\seed0_shot10_split.csv,10,1,2,120,40,40
+0,12,shot12,processed\splits\k16_fewshot_saliency_k8\seed0_shot12_split.csv,12,0,1,120,40,40
+1,5,shot05,processed\splits\k16_fewshot_saliency_k8\seed1_shot05_split.csv,5,1,7,120,40,40
+1,7,shot07,processed\splits\k16_fewshot_saliency_k8\seed1_shot07_split.csv,7,1,5,120,40,40
+1,10,shot10,processed\splits\k16_fewshot_saliency_k8\seed1_shot10_split.csv,10,1,2,120,40,40
+1,12,shot12,processed\splits\k16_fewshot_saliency_k8\seed1_shot12_split.csv,12,0,1,120,40,40
+2,5,shot05,processed\splits\k16_fewshot_saliency_k8\seed2_shot05_split.csv,5,1,7,120,40,40
+2,7,shot07,processed\splits\k16_fewshot_saliency_k8\seed2_shot07_split.csv,7,1,5,120,40,40
+2,10,shot10,processed\splits\k16_fewshot_saliency_k8\seed2_shot10_split.csv,10,1,2,120,40,40
+2,12,shot12,processed\splits\k16_fewshot_saliency_k8\seed2_shot12_split.csv,12,0,1,120,40,40

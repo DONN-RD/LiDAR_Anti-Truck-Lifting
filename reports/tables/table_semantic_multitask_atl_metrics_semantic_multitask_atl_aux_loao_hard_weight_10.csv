@@ -1,0 +1,4 @@
+run_name,mode,model,scope,events,alarm_recall,safe_false_alarm_rate,balanced_accuracy,auprc
+semantic_multitask_atl_aux_loao_hard_weight_10,semantic_aux,cnn,all_events,41,1.0,0.025,0.9875,1.0
+semantic_multitask_atl_aux_loao_hard_weight_10,semantic_aux,cnn,semantic_gold_events,12,1.0,0.09090909090909091,0.9545454545454546,1.0
+semantic_multitask_atl_aux_loao_hard_weight_10,semantic_aux,cnn,beam_semantics,60,,,0.6025811306616965,0.5355085557442774

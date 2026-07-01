@@ -1,0 +1,4 @@
+Dataset,Class,Events,Frames,Mean frames per event,Mean hoist height range,Train events,Val events,Test events,Gold point-labeled frames,Pseudo-labeled frames
+ATL full,alarm,13,7579,583.000,,7,3,3,0,0
+ATL full,safe,200,12836,64.180,,120,40,40,0,0
+FROG full,unlabeled,,170484,,,,,,0,0

@@ -1,0 +1,22 @@
+{
+  "config": "configs/paths.yaml",
+  "split": "processed\\splits\\semantic_p0_arch\\loao_00_split.csv",
+  "index": "processed/atl_keyframe_index.csv",
+  "gold": "labels/gold_label_tasks_human_confirmed.jsonl",
+  "run_name": "semantic_multitask_atl_aux_p0_diag_transformer",
+  "mode": "semantic_aux",
+  "model": "transformer",
+  "seed": 0,
+  "epochs": 50,
+  "max_steps": null,
+  "batch_size": 16,
+  "lr": 0.001,
+  "hidden": 64,
+  "latent": 128,
+  "semantic_loss_weight": 0.2,
+  "event_weight_table": null,
+  "event_weight_column": "sample_weight",
+  "limit_train_events_per_class": null,
+  "num_workers": 0,
+  "device": "auto"
+}

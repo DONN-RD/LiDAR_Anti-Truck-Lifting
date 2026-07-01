@@ -1,0 +1,41 @@
+{
+  "run_dir": "runs\\semantic_multitask_atl_aux_smoke",
+  "checkpoint": "runs\\semantic_multitask_atl_aux_smoke\\best.pt",
+  "split": "test",
+  "mode": "semantic_aux",
+  "model": "cnn",
+  "events": 43,
+  "semantic_gold_events": 11,
+  "semantic_gold_keyframes": 55,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 3,
+    "fp": 36,
+    "tn": 4,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.9,
+    "balanced_accuracy": 0.55,
+    "f1": 0.14285714285714285,
+    "auroc": 0.9666666666666667,
+    "auprc": 0.8095238095238095
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 3,
+    "fp": 8,
+    "tn": 0,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.42857142857142855,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "semantic_metrics": {
+    "accuracy": 0.6378787878787879,
+    "macro_f1": 0.29386248431514655,
+    "mean_iou": 0.2257234292492108
+  }
+}

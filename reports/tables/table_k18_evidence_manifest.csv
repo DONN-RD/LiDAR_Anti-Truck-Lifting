@@ -1,0 +1,10 @@
+artifact,rows,tex,caption,status
+table1_dataset_updated.csv,3,<REPO_ROOT>\paper\tables\table1_dataset_updated.tex,Dataset and keyframe protocol,ok
+table2_original_full_run_context.csv,9,<REPO_ROOT>\paper\tables\table2_original_full_run_context.tex,Original full-run context,ok
+table3_k11_saliency_loao_main.csv,4,<REPO_ROOT>\paper\tables\table3_k11_saliency_loao_main.tex,K11 saliency LOAO main,ok
+table4_k12_keyframe_ablation.csv,5,<REPO_ROOT>\paper\tables\table4_k12_keyframe_ablation.tex,K12 keyframe ablation,ok
+table5_k13_semantic_aux_ablation.csv,3,<REPO_ROOT>\paper\tables\table5_k13_semantic_aux_ablation.tex,K13 semantic auxiliary ablation,ok
+table6_k14_risk_operating_policy.csv,5,<REPO_ROOT>\paper\tables\table6_k14_risk_operating_policy.tex,K14 risk-controlled operating policy,ok
+table7_k15_robustness.csv,192,<REPO_ROOT>\paper\tables\table7_k15_robustness.tex,K15 robustness stress,ok
+table8_k16_fewshot.csv,4,<REPO_ROOT>\paper\tables\table8_k16_fewshot.tex,K16 few-shot supplementary validation,ok
+table9_k17_deployment.csv,4,<REPO_ROOT>\paper\tables\table9_k17_deployment.tex,K17 deployment artifacts,ok

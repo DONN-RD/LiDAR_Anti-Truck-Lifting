@@ -1,0 +1,20 @@
+{
+  "config": "configs/paths.yaml",
+  "split": "processed\\splits\\semantic_loao\\loao_06_split.csv",
+  "index": "processed/atl_keyframe_index.csv",
+  "gold": "labels/gold_label_tasks_human_confirmed.jsonl",
+  "run_name": "semantic_multitask_atl_aux_loao_06",
+  "mode": "semantic_aux",
+  "model": "cnn",
+  "seed": 0,
+  "epochs": 50,
+  "max_steps": null,
+  "batch_size": 16,
+  "lr": 0.001,
+  "hidden": 64,
+  "latent": 128,
+  "semantic_loss_weight": 0.2,
+  "limit_train_events_per_class": null,
+  "num_workers": 0,
+  "device": "auto"
+}

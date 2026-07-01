@@ -1,0 +1,42 @@
+{
+  "run_dir": "runs\\k12_keyframe_ablation_saliency_k5_tcn_seed0_fold12",
+  "checkpoint": "runs\\k12_keyframe_ablation_saliency_k5_tcn_seed0_fold12\\best.pt",
+  "split": "test",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "events": 41,
+  "semantic_gold_events": 10,
+  "semantic_gold_keyframes": 50,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 1,
+    "fp": 1,
+    "tn": 39,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.025,
+    "balanced_accuracy": 0.9875,
+    "f1": 0.6666666666666666,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 1,
+    "fp": 0,
+    "tn": 9,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.0,
+    "balanced_accuracy": 1.0,
+    "f1": 1.0,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "semantic_metrics": {
+    "accuracy": 0.8464444444444444,
+    "macro_f1": 0.5875828762371881,
+    "mean_iou": 0.5004764389807352
+  },
+  "expected_keyframes": 5
+}

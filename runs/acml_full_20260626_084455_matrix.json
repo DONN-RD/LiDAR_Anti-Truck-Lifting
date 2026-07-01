@@ -1,0 +1,1435 @@
+{
+  "run_name": "acml_full_20260626_084455",
+  "records": [
+    {
+      "name": "rule_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/10_eval_rule_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_rule_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "classical_rf_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/11_train_classical_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--seed",
+        "0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_classical_rf_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn1d",
+        "--seed",
+        "0",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn1d_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn1d_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_tcn",
+        "--seed",
+        "0",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_tcn_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_tcn_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_transformer",
+        "--seed",
+        "0",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_transformer_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_transformer_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn1d",
+        "--seed",
+        "0",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn1d_seed0",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn1d_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_tcn",
+        "--seed",
+        "0",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_tcn_seed0",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_tcn_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_transformer",
+        "--seed",
+        "0",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_transformer_seed0",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_transformer_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "ours_sem_motion",
+        "--seed",
+        "0",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_ours_sem_motion_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_ours_sem_motion_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "rule_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/10_eval_rule_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_rule_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "classical_rf_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/11_train_classical_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--seed",
+        "1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_classical_rf_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_train_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn1d",
+        "--seed",
+        "1",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn1d_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_train_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_eval_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn1d_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_eval_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_train_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_tcn",
+        "--seed",
+        "1",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_tcn_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_train_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_eval_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_tcn_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_eval_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_train_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_transformer",
+        "--seed",
+        "1",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_transformer_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_train_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_eval_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_transformer_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_eval_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_train_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn1d",
+        "--seed",
+        "1",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn1d_seed1",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_train_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_eval_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn1d_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_eval_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_train_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_tcn",
+        "--seed",
+        "1",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_tcn_seed1",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_train_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_eval_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_tcn_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_eval_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_train_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_transformer",
+        "--seed",
+        "1",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_transformer_seed1",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_train_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_eval_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_transformer_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_eval_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_train_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "ours_sem_motion",
+        "--seed",
+        "1",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_ours_sem_motion_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_train_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_eval_seed1",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_ours_sem_motion_seed1"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_eval_seed1.log",
+      "returncode": 0
+    },
+    {
+      "name": "rule_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/10_eval_rule_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_rule_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "classical_rf_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/11_train_classical_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--seed",
+        "2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_classical_rf_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_train_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn1d",
+        "--seed",
+        "2",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn1d_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_train_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_eval_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn1d_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_eval_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_train_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_tcn",
+        "--seed",
+        "2",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_tcn_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_train_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_eval_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_tcn_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_eval_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_train_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_transformer",
+        "--seed",
+        "2",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_transformer_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_train_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_eval_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_transformer_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_eval_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_train_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn1d",
+        "--seed",
+        "2",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn1d_seed2",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_train_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_eval_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn1d_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_eval_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_train_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_tcn",
+        "--seed",
+        "2",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_tcn_seed2",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_train_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_eval_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_tcn_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_eval_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_train_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_transformer",
+        "--seed",
+        "2",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_transformer_seed2",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_train_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_eval_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_transformer_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_eval_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_train_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "ours_sem_motion",
+        "--seed",
+        "2",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_ours_sem_motion_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_train_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_eval_seed2",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_ours_sem_motion_seed2"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_eval_seed2.log",
+      "returncode": 0
+    },
+    {
+      "name": "rule_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/10_eval_rule_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_rule_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "classical_rf_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/11_train_classical_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--seed",
+        "3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_classical_rf_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_train_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn1d",
+        "--seed",
+        "3",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn1d_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_train_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_eval_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn1d_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_eval_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_train_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_tcn",
+        "--seed",
+        "3",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_tcn_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_train_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_eval_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_tcn_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_eval_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_train_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_transformer",
+        "--seed",
+        "3",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_transformer_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_train_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_eval_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_transformer_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_eval_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_train_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn1d",
+        "--seed",
+        "3",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn1d_seed3",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_train_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_eval_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn1d_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_eval_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_train_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_tcn",
+        "--seed",
+        "3",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_tcn_seed3",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_train_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_eval_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_tcn_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_eval_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_train_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_transformer",
+        "--seed",
+        "3",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_transformer_seed3",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_train_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_eval_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_transformer_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_eval_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_train_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "ours_sem_motion",
+        "--seed",
+        "3",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_ours_sem_motion_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_train_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_eval_seed3",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_ours_sem_motion_seed3"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_eval_seed3.log",
+      "returncode": 0
+    },
+    {
+      "name": "rule_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/10_eval_rule_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_rule_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "classical_rf_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/11_train_classical_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--seed",
+        "4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_classical_rf_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_train_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn1d",
+        "--seed",
+        "4",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn1d_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_train_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_eval_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn1d_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn1d_eval_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_train_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_tcn",
+        "--seed",
+        "4",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_tcn_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_train_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_eval_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_tcn_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_tcn_eval_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_train_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "cnn_transformer",
+        "--seed",
+        "4",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_cnn_transformer_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_train_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_eval_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn_transformer_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_cnn_transformer_eval_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_train_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn1d",
+        "--seed",
+        "4",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn1d_seed4",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_train_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_eval_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn1d_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn1d_eval_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_train_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_tcn",
+        "--seed",
+        "4",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_tcn_seed4",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_train_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_eval_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_tcn_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_tcn_eval_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_train_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "frog_ssl_cnn_transformer",
+        "--seed",
+        "4",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_frog_ssl_cnn_transformer_seed4",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_train_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_eval_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_frog_ssl_cnn_transformer_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_frog_ssl_cnn_transformer_eval_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_train_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_split.csv",
+        "--model",
+        "ours_sem_motion",
+        "--seed",
+        "4",
+        "--epochs",
+        "120",
+        "--batch-size",
+        "32",
+        "--run-name",
+        "acml_full_20260626_084455_ours_sem_motion_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_train_seed4.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_eval_seed4",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_full_20260626_084455_ours_sem_motion_seed4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_full_20260626_084455_ours_sem_motion_eval_seed4.log",
+      "returncode": 0
+    }
+  ]
+}

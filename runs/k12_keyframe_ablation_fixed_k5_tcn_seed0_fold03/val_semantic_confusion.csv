@@ -1,0 +1,8 @@
+gold_label,pred_container,pred_chassis,pred_wheel,pred_ground,pred_gap,pred_noise,pred_unknown,support
+container,15531,10,0,0,38,22,294,15895
+chassis,311,9247,0,0,177,0,8,9743
+wheel,0,29,5,0,0,0,0,34
+ground,0,0,0,7548,0,122,130,7800
+gap,142,146,10,0,125,2,77,502
+noise,120,141,0,0,7,1305,43,1616
+unknown,369,294,107,0,361,620,5859,7610

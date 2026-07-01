@@ -1,0 +1,15 @@
+{
+  "config": "configs\\paths.yaml",
+  "split": "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+  "model": "ours_sem_motion",
+  "pretrained": null,
+  "seed": 0,
+  "epochs": 1,
+  "max_steps": 20,
+  "batch_size": 8,
+  "window_len": 32,
+  "limit_events_per_class": 4,
+  "lr": 0.001,
+  "run_name": "acml_smoke_ours_sem_motion_seed0",
+  "num_workers": 0
+}

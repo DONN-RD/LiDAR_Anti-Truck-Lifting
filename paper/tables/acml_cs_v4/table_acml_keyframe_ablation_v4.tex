@@ -1,0 +1,17 @@
+\begin{table}[t]
+\begin{center}
+\caption{Keyframe ablation summary. Saliency K8 is the only TCN variant with full alarm recall and P0 recovery.}\label{tab:acml-keyframe-ablation}
+\scriptsize
+\begin{tabular}{lclccc}
+\toprule
+Variant & K & Recall (\%) & False alarms & P0 & P0 score \\
+\midrule
+Fixed K5 & 5 & 76.9 & 25/520 & no & 0.437 \\
+Uniform K5 & 5 & 84.6 & 17/520 & no & 0.338 \\
+Saliency K5 & 5 & 76.9 & 16/520 & no & 0.301 \\
+Saliency K8 & 8 & 100.0 & 18/520 & yes & 0.911 \\
+Window K12 & 12 & 76.9 & 12/520 & yes & 0.939 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

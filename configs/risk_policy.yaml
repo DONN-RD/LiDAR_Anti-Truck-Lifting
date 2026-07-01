@@ -1,0 +1,20 @@
+run_prefix: "acml_full_20260626_102640"
+risk_target_total: 0.001
+risk_target_miss: 0.001
+risk_target_false_alarm: 0.001
+notification_recall_target: 1.0
+confidence_level: 0.95
+threshold_grid:
+  start: 0.0
+  stop: 1.0
+  num: 1001
+decision_labels:
+  safe: 0
+  notify: 1
+  alarm_stop: 2
+  unknown: 3
+unknown_policy:
+  low_semantic_confidence: true
+  height_decode_failed: true
+  pointcloud_quality_bad: true
+  model_disagreement: true

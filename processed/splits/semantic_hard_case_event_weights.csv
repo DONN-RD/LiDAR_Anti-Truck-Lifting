@@ -1,0 +1,11 @@
+event_id,class_label,sample_weight,reasons
+alarm:portatl_alarm_0002,alarm,3.0,p0_nearest_detected_alarm_control
+alarm:portatl_alarm_0003,alarm,3.0,p0_nearest_detected_alarm_control
+alarm:portatl_alarm_0005,alarm,3.0,p0_nearest_detected_alarm_control
+alarm:portatl_alarm_0009,alarm,3.0,p0_nearest_detected_alarm_control
+alarm:portatl_alarm_0010,alarm,3.0,p0_nearest_detected_alarm_control
+alarm:portatl_alarm_0012,alarm,2.0,semantic_aux_rescued_alarm
+safe:portatl_safe_0197,safe,3.0,repeated_semantic_aux_hard_negative
+safe:portatl_safe_0198,safe,3.0,repeated_semantic_aux_hard_negative
+safe:portatl_safe_0199,safe,3.0,repeated_semantic_aux_hard_negative
+safe:portatl_safe_0200,safe,2.0,repeated_event_only_hard_negative

@@ -1,0 +1,4 @@
+keyframe_variant,semantic_variant,model,seed,fold,heldout_alarm,score,detected,is_p0,false_alarms,test_safe
+saliency_k8,event_only,tcn,0,00,alarm:portatl_alarm_0001,0.789371,yes,yes,10,10
+saliency_k8,human_semantic_aux,tcn,0,00,alarm:portatl_alarm_0001,0.750740,yes,yes,10,10
+saliency_k8,shuffled_semantic_aux,tcn,0,00,alarm:portatl_alarm_0001,0.752325,yes,yes,10,10

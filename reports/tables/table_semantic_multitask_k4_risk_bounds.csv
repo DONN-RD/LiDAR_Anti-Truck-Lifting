@@ -1,0 +1,4 @@
+policy,pooled_rows,pooled_alarm_rows,pooled_safe_rows,unique_alarm_events,unique_safe_events,misses,false_alarms,observed_miss_rate,observed_false_alarm_rate,miss_upper95,false_alarm_upper95,miss_target_certified,far_target_certified,claim_scope
+event_only_default05,215,15,200,9,134,0,4,0.000000,0.020000,0.181036,0.045180,no,no,pooled_development_seed_rows_not_field_certification
+semantic_aux_default05,215,15,200,9,134,0,3,0.000000,0.015000,0.181036,0.038310,no,no,pooled_development_seed_rows_not_field_certification
+semantic_confirm_event05_aux_margin,215,15,200,9,134,2,2,0.133333,0.010000,0.363442,0.031143,no,no,pooled_development_seed_rows_not_field_certification

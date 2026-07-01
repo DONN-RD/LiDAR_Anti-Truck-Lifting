@@ -1,0 +1,11 @@
+seed,model,features,threshold,n_train,n_val,n_test,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,auroc,auprc,tp,fp,tn,fn
+0,frames_only,frames,0.432431,127,43,43,1.0,0.075,0.9625,0.6666666666666666,1.0,1.0,3,3,37,0
+0,length_metadata,frames;log_frames;file_size_bytes;log_file_size_bytes;duration_sec,0.694461,127,43,43,1.0,0.075,0.9625,0.6666666666666666,1.0,1.0,3,3,37,0
+1,frames_only,frames,0.416961,127,43,43,1.0,0.075,0.9625,0.6666666666666666,0.9750000000000001,0.6388888888888888,3,3,37,0
+1,length_metadata,frames;log_frames;file_size_bytes;log_file_size_bytes;duration_sec,0.693078,127,43,43,1.0,0.05,0.975,0.75,0.9916666666666667,0.9166666666666665,3,2,38,0
+2,frames_only,frames,0.468091,127,43,43,0.3333333333333333,0.025,0.6541666666666667,0.4,0.9333333333333333,0.44285714285714284,1,1,39,2
+2,length_metadata,frames;log_frames;file_size_bytes;log_file_size_bytes;duration_sec,0.896199,127,43,43,0.3333333333333333,0.025,0.6541666666666667,0.4,0.9333333333333333,0.44285714285714284,1,1,39,2
+3,frames_only,frames,0.290740,127,43,43,1.0,0.075,0.9625,0.6666666666666666,0.975,0.6,3,3,37,0
+3,length_metadata,frames;log_frames;file_size_bytes;log_file_size_bytes;duration_sec,0.250671,127,43,43,0.3333333333333333,0.1,0.6166666666666667,0.25,0.5833333333333333,0.1873931623931624,1,4,36,2
+4,frames_only,frames,0.407660,127,43,43,1.0,0.1,0.95,0.6,0.9833333333333334,0.8055555555555556,3,4,36,0
+4,length_metadata,frames;log_frames;file_size_bytes;log_file_size_bytes;duration_sec,0.759673,127,43,43,1.0,0.1,0.95,0.6,0.9666666666666667,0.5888888888888889,3,4,36,0

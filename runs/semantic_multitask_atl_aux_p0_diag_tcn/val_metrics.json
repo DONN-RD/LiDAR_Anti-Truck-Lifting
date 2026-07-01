@@ -1,0 +1,41 @@
+{
+  "run_dir": "runs\\semantic_multitask_atl_aux_p0_diag_tcn",
+  "checkpoint": "runs\\semantic_multitask_atl_aux_p0_diag_tcn\\best.pt",
+  "split": "val",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "events": 41,
+  "semantic_gold_events": 8,
+  "semantic_gold_keyframes": 40,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 0,
+    "fp": 2,
+    "tn": 38,
+    "fn": 1,
+    "alarm_recall": 0.0,
+    "safe_false_alarm_rate": 0.05,
+    "balanced_accuracy": 0.475,
+    "f1": 0.0,
+    "auroc": 0.95,
+    "auprc": 0.3333333333333333
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 0,
+    "fp": 2,
+    "tn": 5,
+    "fn": 1,
+    "alarm_recall": 0.0,
+    "safe_false_alarm_rate": 0.2857142857142857,
+    "balanced_accuracy": 0.35714285714285715,
+    "f1": 0.0,
+    "auroc": 0.7142857142857143,
+    "auprc": 0.3333333333333333
+  },
+  "semantic_metrics": {
+    "accuracy": 0.8223611111111111,
+    "macro_f1": 0.4713612558965461,
+    "mean_iou": 0.4078177353522944
+  }
+}

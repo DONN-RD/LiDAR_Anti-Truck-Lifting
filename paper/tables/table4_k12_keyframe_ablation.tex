@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{lllllllllllllllll}
+\toprule
+variant & keyframes & model & seed & folds & alarm\_detected & false\_alarms & alarm\_recall & safe\_false\_alarm\_rate & balanced\_accuracy & f1 & miss\_upper95 & false\_alarm\_upper95 & p0\_score & p0\_detected & missed\_alarm\_events & source\_table \\
+\midrule
+fixed\_k5 & 5 & tcn & 0 & 13 & 10/13 & 25/520 & 0.769231 & 0.048077 & 0.860577 & 0.416667 & 0.494650 & 0.066503 & 0.437247 & no & alarm:LidarData\_20250409\_082041;alarm:LidarData\_20250410\_091559;alarm:LidarData\_20250411\_101527 & reports/tables/table\_k12\_keyframe\_ablation\_summary.csv \\
+saliency\_k5 & 5 & tcn & 0 & 13 & 10/13 & 16/520 & 0.769231 & 0.030769 & 0.869231 & 0.512821 & 0.494650 & 0.046359 & 0.300532 & no & alarm:LidarData\_20250409\_082041;alarm:LidarData\_20250409\_083912;alarm:LidarData\_20250410\_091042 & reports/tables/table\_k12\_keyframe\_ablation\_summary.csv \\
+saliency\_k8 & 8 & tcn & 0 & 13 & 13/13 & 18/520 & 1.000000 & 0.034615 & 0.982692 & 0.590909 & 0.205817 & 0.050900 & 0.911111 & yes &  & reports/tables/table\_k12\_keyframe\_ablation\_summary.csv \\
+saliency\_window\_k12 & 12 & tcn & 0 & 13 & 10/13 & 12/520 & 0.769231 & 0.023077 & 0.873077 & 0.571429 & 0.494650 & 0.037122 & 0.938882 & yes & alarm:LidarData\_20250410\_105725;alarm:LidarData\_20250410\_105818;alarm:LidarData\_20250411\_101527 & reports/tables/table\_k12\_keyframe\_ablation\_summary.csv \\
+uniform\_k5 & 5 & tcn & 0 & 13 & 11/13 & 17/520 & 0.846154 & 0.032692 & 0.906731 & 0.536585 & 0.410099 & 0.048635 & 0.337562 & no & alarm:LidarData\_20250409\_082041;alarm:LidarData\_20250410\_091559 & reports/tables/table\_k12\_keyframe\_ablation\_summary.csv \\
+\bottomrule
+\end{tabular}
+\caption{K12 keyframe ablation}
+\label{tab:k12}
+\end{table}

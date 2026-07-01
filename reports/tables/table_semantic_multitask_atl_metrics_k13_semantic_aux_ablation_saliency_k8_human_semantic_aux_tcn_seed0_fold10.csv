@@ -1,0 +1,4 @@
+run_name,mode,model,scope,events,alarm_recall,safe_false_alarm_rate,balanced_accuracy,auprc
+k13_semantic_aux_ablation_saliency_k8_human_semantic_aux_tcn_seed0_fold10,semantic_aux,tcn,all_events,41,1.0,0.125,0.9375,1.0
+k13_semantic_aux_ablation_saliency_k8_human_semantic_aux_tcn_seed0_fold10,semantic_aux,tcn,semantic_gold_events,12,1.0,0.36363636363636365,0.8181818181818181,1.0
+k13_semantic_aux_ablation_saliency_k8_human_semantic_aux_tcn_seed0_fold10,semantic_aux,tcn,beam_semantics,60,,,0.6325062973235863,0.5626147377660295

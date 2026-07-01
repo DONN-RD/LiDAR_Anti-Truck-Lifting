@@ -1,0 +1,249 @@
+{
+  "quantized": [
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn1d_seed0\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn1d_seed0\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn1d_seed1\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn1d_seed1\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn1d_seed2\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn1d_seed2\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn1d_seed3\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn1d_seed3\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn1d_seed4\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn1d_seed4\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_tcn_seed0\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_tcn_seed0\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_tcn_seed1\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_tcn_seed1\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_tcn_seed2\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_tcn_seed2\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_tcn_seed3\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_tcn_seed3\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_tcn_seed4\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_tcn_seed4\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_transformer_seed0\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_transformer_seed0\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_transformer_seed1\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_transformer_seed1\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_transformer_seed2\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_transformer_seed2\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_transformer_seed3\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_transformer_seed3\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_cnn_transformer_seed4\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_cnn_transformer_seed4\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed0\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed0\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed1\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed1\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed2\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed2\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed3\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed3\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed4\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn1d_seed4\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.3070659637451172,
+      "output_size_mb": 0.09246063232421875
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed0\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed0\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed1\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed1\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed2\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed2\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed3\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed3\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed4\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed4\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed0\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed0\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed1\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed1\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed2\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed2\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed3\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed3\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed4\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_frog_ssl_cnn_transformer_seed4\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 0.8398723602294922,
+      "output_size_mb": 0.26582813262939453
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_ours_sem_motion_seed0\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_ours_sem_motion_seed0\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_ours_sem_motion_seed1\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_ours_sem_motion_seed1\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_ours_sem_motion_seed2\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_ours_sem_motion_seed2\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_ours_sem_motion_seed3\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_ours_sem_motion_seed3\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    },
+    {
+      "input": "runs\\acml_full_20260626_102640_ours_sem_motion_seed4\\model.onnx",
+      "output": "runs\\acml_full_20260626_102640_ours_sem_motion_seed4\\model.int8.onnx",
+      "method": "int8_ptq",
+      "input_size_mb": 1.0615596771240234,
+      "output_size_mb": 0.2925434112548828
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\begin{center}
+\caption{Evidence ladder and claim boundary. K12 is the main supported result; K14 and K17 are engineering support only.}\label{tab:acml-evidence-boundary}
+\scriptsize
+\begin{tabular}{llll}
+\toprule
+Stage & Role & Evidence & Claim use \\
+\midrule
+K11 & baseline TCN & 12/13; P0 no & context \\
+K12 & saliency K8 & 13/13; P0 yes & main support \\
+K14 & layered policy & notify 13/13; stop 11/13 & bounded policy \\
+K17 & CPU artifact & 4.27x vs PyTorch FP32 & runtime only \\
+Not claimed & deployment boundary & field/live/robustness & out of scope \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

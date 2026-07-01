@@ -1,0 +1,4 @@
+run_name,mode,model,scope,events,alarm_recall,safe_false_alarm_rate,balanced_accuracy,auprc
+k11_saliency_loao_tcn_seed2_fold09,semantic_aux,tcn,all_events,41,1.0,0.025,0.9875,1.0
+k11_saliency_loao_tcn_seed2_fold09,semantic_aux,tcn,semantic_gold_events,11,1.0,0.1,0.95,1.0
+k11_saliency_loao_tcn_seed2_fold09,semantic_aux,tcn,beam_semantics,55,,,0.6190222901069576,0.5593977308404322

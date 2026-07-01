@@ -1,0 +1,4 @@
+table,path
+table_acml_v5_keyframe_evidence.tex,paper\tables\acml_data_v5\table_acml_v5_keyframe_evidence.tex
+table_acml_v5_policy_evidence.tex,paper\tables\acml_data_v5\table_acml_v5_policy_evidence.tex
+table_acml_v5_controls_evidence.tex,paper\tables\acml_data_v5\table_acml_v5_controls_evidence.tex

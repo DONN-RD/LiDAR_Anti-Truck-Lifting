@@ -1,0 +1,1709 @@
+{
+  "seed": 1,
+  "rows": [
+    {
+      "event_id": "alarm:portatl_alarm_0001",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0001_bae2057371.npz",
+      "frames": "1238"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0009",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0009_46dfaa8be4.npz",
+      "frames": "144"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0013",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0013_238f510573.npz",
+      "frames": "1152"
+    },
+    {
+      "event_id": "safe:portatl_safe_0013",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0013_e09f019cd0.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0014",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0014_700c0c7d32.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0015",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0015_30c334c21e.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0020",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0020_3504334a9c.npz",
+      "frames": "59"
+    },
+    {
+      "event_id": "safe:portatl_safe_0021",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0021_8150400866.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0025",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0025_0fc6732364.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0032",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0032_68d7f7d703.npz",
+      "frames": "48"
+    },
+    {
+      "event_id": "safe:portatl_safe_0036",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0036_e62ada11a6.npz",
+      "frames": "39"
+    },
+    {
+      "event_id": "safe:portatl_safe_0037",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0037_950b13b872.npz",
+      "frames": "34"
+    },
+    {
+      "event_id": "safe:portatl_safe_0038",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0038_dad83a5073.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0039",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0039_84c215d63d.npz",
+      "frames": "56"
+    },
+    {
+      "event_id": "safe:portatl_safe_0041",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0041_930645fc35.npz",
+      "frames": "37"
+    },
+    {
+      "event_id": "safe:portatl_safe_0044",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0044_bc0ccb87b8.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0061",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0061_392adec081.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0064",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0064_18e1c4dc3a.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0068",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0068_9927353661.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0080",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0080_6191ab1a4e.npz",
+      "frames": "37"
+    },
+    {
+      "event_id": "safe:portatl_safe_0081",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0081_c1f4b39771.npz",
+      "frames": "44"
+    },
+    {
+      "event_id": "safe:portatl_safe_0084",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0084_48f5af458f.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0090",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0090_514d8ca02e.npz",
+      "frames": "1"
+    },
+    {
+      "event_id": "safe:portatl_safe_0102",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0102_788b461b70.npz",
+      "frames": "70"
+    },
+    {
+      "event_id": "safe:portatl_safe_0105",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0105_e92cddeb37.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0120",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0120_923fdbea74.npz",
+      "frames": "33"
+    },
+    {
+      "event_id": "safe:portatl_safe_0133",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0133_89d78c7765.npz",
+      "frames": "43"
+    },
+    {
+      "event_id": "safe:portatl_safe_0135",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0135_887652f5b7.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0137",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0137_bbc22cbb6f.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0140",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0140_59062a5ae6.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0147",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0147_6eb3a81dad.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0157",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0157_caf3ec296b.npz",
+      "frames": "65"
+    },
+    {
+      "event_id": "safe:portatl_safe_0158",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0158_94a9a115f1.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0160",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0160_8022d6779f.npz",
+      "frames": "114"
+    },
+    {
+      "event_id": "safe:portatl_safe_0166",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0166_b1254027c9.npz",
+      "frames": "48"
+    },
+    {
+      "event_id": "safe:portatl_safe_0168",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0168_aaf9cf9964.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0169",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0169_ec6910c21b.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0175",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0175_7afc0a974f.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0180",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0180_cce79359d8.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0181",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0181_02657a3236.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0183",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0183_a3aca7f611.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0184",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0184_6f1812622f.npz",
+      "frames": "107"
+    },
+    {
+      "event_id": "safe:portatl_safe_0196",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "test",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0196_494b6ddb1d.npz",
+      "frames": "2167"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0002",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0002_2bb253dafb.npz",
+      "frames": "1404"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0003",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0003_956c57e5ac.npz",
+      "frames": "405"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0005",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0005_941994441e.npz",
+      "frames": "66"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0007",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0007_db28f0317a.npz",
+      "frames": "96"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0008",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0008_42d4038bfc.npz",
+      "frames": "338"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0010",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0010_5aa1634ea2.npz",
+      "frames": "470"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0011",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0011_e7dbbd1dea.npz",
+      "frames": "195"
+    },
+    {
+      "event_id": "safe:portatl_safe_0001",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_1_47a91dc88b.npz",
+      "frames": "108"
+    },
+    {
+      "event_id": "safe:portatl_safe_0002",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_2_7f6e57187c.npz",
+      "frames": "112"
+    },
+    {
+      "event_id": "safe:portatl_safe_0003",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0003_8849bee222.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0006",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0006_8b926f95ba.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0007",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0007_78556ff5c9.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0008",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0008_6027b5219c.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0009",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0009_6742551476.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0012",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0012_c32aab5ae3.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0017",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0017_1f30be29a8.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0022",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0022_11315675ab.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0023",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0023_805beb094c.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0026",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0026_cb740ee087.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0027",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0027_28d9bcaae5.npz",
+      "frames": "49"
+    },
+    {
+      "event_id": "safe:portatl_safe_0028",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0028_46872cfb48.npz",
+      "frames": "45"
+    },
+    {
+      "event_id": "safe:portatl_safe_0030",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0030_0e769a0c6d.npz",
+      "frames": "51"
+    },
+    {
+      "event_id": "safe:portatl_safe_0031",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0031_dd100c1dff.npz",
+      "frames": "39"
+    },
+    {
+      "event_id": "safe:portatl_safe_0035",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0035_d8fb15c2f0.npz",
+      "frames": "58"
+    },
+    {
+      "event_id": "safe:portatl_safe_0040",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0040_561c76e7c0.npz",
+      "frames": "60"
+    },
+    {
+      "event_id": "safe:portatl_safe_0042",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0042_2b387e7ddc.npz",
+      "frames": "48"
+    },
+    {
+      "event_id": "safe:portatl_safe_0045",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0045_09adee6855.npz",
+      "frames": "33"
+    },
+    {
+      "event_id": "safe:portatl_safe_0046",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0046_fed8a9d605.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0047",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0047_7089c9be4f.npz",
+      "frames": "107"
+    },
+    {
+      "event_id": "safe:portatl_safe_0048",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0048_d2bef1538d.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0049",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0049_39f92a27c6.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0050",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0050_71b6df4be2.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0051",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0051_8adfb1b193.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0052",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0052_c9559e08dc.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0053",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0053_fa31244074.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0055",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0055_d3b0836e2a.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0056",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0056_06b332442c.npz",
+      "frames": "39"
+    },
+    {
+      "event_id": "safe:portatl_safe_0057",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0057_19b1ece9e0.npz",
+      "frames": "173"
+    },
+    {
+      "event_id": "safe:portatl_safe_0059",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0059_a2ae38ae52.npz",
+      "frames": "35"
+    },
+    {
+      "event_id": "safe:portatl_safe_0060",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0060_0486634cf7.npz",
+      "frames": "42"
+    },
+    {
+      "event_id": "safe:portatl_safe_0062",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0062_770a66d5bb.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0063",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0063_7ed99bab0f.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0065",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0065_72e4704189.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0066",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0066_640ee76224.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0067",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0067_1fb0cd3793.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0069",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0069_62009d0d2f.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0070",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0070_ba37896262.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0071",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0071_8f392f5459.npz",
+      "frames": "21"
+    },
+    {
+      "event_id": "safe:portatl_safe_0072",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0072_b2b8ccad83.npz",
+      "frames": "37"
+    },
+    {
+      "event_id": "safe:portatl_safe_0073",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0073_dbe95307a3.npz",
+      "frames": "58"
+    },
+    {
+      "event_id": "safe:portatl_safe_0074",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0074_88491332ac.npz",
+      "frames": "49"
+    },
+    {
+      "event_id": "safe:portatl_safe_0075",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0075_dd96573697.npz",
+      "frames": "21"
+    },
+    {
+      "event_id": "safe:portatl_safe_0076",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0076_c0467443ea.npz",
+      "frames": "68"
+    },
+    {
+      "event_id": "safe:portatl_safe_0078",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0078_2b722c48ad.npz",
+      "frames": "126"
+    },
+    {
+      "event_id": "safe:portatl_safe_0079",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0079_08275ea9ef.npz",
+      "frames": "33"
+    },
+    {
+      "event_id": "safe:portatl_safe_0082",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0082_367f563bc5.npz",
+      "frames": "25"
+    },
+    {
+      "event_id": "safe:portatl_safe_0083",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0083_f147aed40f.npz",
+      "frames": "6"
+    },
+    {
+      "event_id": "safe:portatl_safe_0085",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0085_9bd9fe2370.npz",
+      "frames": "14"
+    },
+    {
+      "event_id": "safe:portatl_safe_0086",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0086_b66c0391a0.npz",
+      "frames": "1"
+    },
+    {
+      "event_id": "safe:portatl_safe_0089",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0089_6cd2a254e0.npz",
+      "frames": "26"
+    },
+    {
+      "event_id": "safe:portatl_safe_0091",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0091_d842ea4569.npz",
+      "frames": "1"
+    },
+    {
+      "event_id": "safe:portatl_safe_0094",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0094_a5cb151802.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0095",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0095_6813cd2808.npz",
+      "frames": "125"
+    },
+    {
+      "event_id": "safe:portatl_safe_0096",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0096_763f886ff2.npz",
+      "frames": "53"
+    },
+    {
+      "event_id": "safe:portatl_safe_0098",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0098_eba34057d4.npz",
+      "frames": "44"
+    },
+    {
+      "event_id": "safe:portatl_safe_0099",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0099_90ef205d2f.npz",
+      "frames": "39"
+    },
+    {
+      "event_id": "safe:portatl_safe_0100",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0100_6162f72d6d.npz",
+      "frames": "38"
+    },
+    {
+      "event_id": "safe:portatl_safe_0101",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0101_cbfa5765f9.npz",
+      "frames": "54"
+    },
+    {
+      "event_id": "safe:portatl_safe_0104",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0104_0d138eb37e.npz",
+      "frames": "34"
+    },
+    {
+      "event_id": "safe:portatl_safe_0107",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0107_55a95c3235.npz",
+      "frames": "34"
+    },
+    {
+      "event_id": "safe:portatl_safe_0109",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0109_403576921a.npz",
+      "frames": "35"
+    },
+    {
+      "event_id": "safe:portatl_safe_0110",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0110_c84f2cbf9f.npz",
+      "frames": "69"
+    },
+    {
+      "event_id": "safe:portatl_safe_0111",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0111_3a707eadbf.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0113",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0113_05cd7c667c.npz",
+      "frames": "38"
+    },
+    {
+      "event_id": "safe:portatl_safe_0115",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0115_1c8dc4e15d.npz",
+      "frames": "35"
+    },
+    {
+      "event_id": "safe:portatl_safe_0116",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0116_0c92c9dacc.npz",
+      "frames": "38"
+    },
+    {
+      "event_id": "safe:portatl_safe_0117",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0117_1f7269553f.npz",
+      "frames": "36"
+    },
+    {
+      "event_id": "safe:portatl_safe_0118",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0118_46bb4b45f9.npz",
+      "frames": "40"
+    },
+    {
+      "event_id": "safe:portatl_safe_0119",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0119_061a32280c.npz",
+      "frames": "63"
+    },
+    {
+      "event_id": "safe:portatl_safe_0121",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0121_7edca6fab4.npz",
+      "frames": "43"
+    },
+    {
+      "event_id": "safe:portatl_safe_0123",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0123_21696697ec.npz",
+      "frames": "53"
+    },
+    {
+      "event_id": "safe:portatl_safe_0125",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0125_693018b25d.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0126",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0126_073347e049.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0127",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0127_7654c50953.npz",
+      "frames": "37"
+    },
+    {
+      "event_id": "safe:portatl_safe_0128",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0128_6f32251faa.npz",
+      "frames": "60"
+    },
+    {
+      "event_id": "safe:portatl_safe_0129",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0129_472f306e0b.npz",
+      "frames": "41"
+    },
+    {
+      "event_id": "safe:portatl_safe_0130",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0130_789c51dd8c.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0131",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0131_e61807edd5.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0132",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0132_eac1296f96.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0134",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0134_cc0d042e32.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0136",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0136_3a0924c619.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0138",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0138_f208b56404.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0139",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0139_1ef2e4111b.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0141",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0141_f7727444a8.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0142",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0142_7e96625a9b.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0143",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0143_a189232839.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0148",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0148_434e2488e5.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0149",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0149_ac2f338f97.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0151",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0151_b8beccb95a.npz",
+      "frames": "221"
+    },
+    {
+      "event_id": "safe:portatl_safe_0152",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0152_2cdb66532d.npz",
+      "frames": "464"
+    },
+    {
+      "event_id": "safe:portatl_safe_0154",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0154_1a59aa6fe2.npz",
+      "frames": "121"
+    },
+    {
+      "event_id": "safe:portatl_safe_0155",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0155_5e02c1fa16.npz",
+      "frames": "1"
+    },
+    {
+      "event_id": "safe:portatl_safe_0156",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0156_eeaffabbf1.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0159",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0159_9aafaf24eb.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0161",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0161_8f8ae687fe.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0162",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0162_a205b4325d.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0163",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0163_dc9b888b70.npz",
+      "frames": "39"
+    },
+    {
+      "event_id": "safe:portatl_safe_0165",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0165_ffbad9702f.npz",
+      "frames": "37"
+    },
+    {
+      "event_id": "safe:portatl_safe_0167",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0167_a10c9f31e0.npz",
+      "frames": "97"
+    },
+    {
+      "event_id": "safe:portatl_safe_0170",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0170_77bb3babd9.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0171",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0171_64a1c7a571.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0173",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0173_7d2cb4d0c3.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0174",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0174_d2e44c257e.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0176",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0176_231ff0927b.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0177",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0177_69c4638c81.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0179",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0179_d94397c9d4.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0185",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0185_e79f0c60cb.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0186",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0186_9c17abee91.npz",
+      "frames": "41"
+    },
+    {
+      "event_id": "safe:portatl_safe_0188",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0188_466fc160bd.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0189",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0189_b874b8a685.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0190",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0190_118360b453.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0191",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0191_2f60b50619.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0194",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0194_8f7a04fdbb.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0195",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0195_f63b5558d8.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0197",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0197_4f68f3ed79.npz",
+      "frames": "114"
+    },
+    {
+      "event_id": "safe:portatl_safe_0198",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0198_0818bea61d.npz",
+      "frames": "277"
+    },
+    {
+      "event_id": "safe:portatl_safe_0199",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "train",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0199_e0c7db497a.npz",
+      "frames": "849"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0004",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0004_bcacd63d4d.npz",
+      "frames": "117"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0006",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0006_4d3038006a.npz",
+      "frames": "107"
+    },
+    {
+      "event_id": "alarm:portatl_alarm_0012",
+      "class_label": "alarm",
+      "label_id": "1",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\alarm_portatl_alarm_0012_90818ed284.npz",
+      "frames": "1847"
+    },
+    {
+      "event_id": "safe:portatl_safe_0004",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0004_30721b9315.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0005",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0005_566c50f663.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0010",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0010_75cc18c27e.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0011",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0011_a25048b36b.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0016",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0016_ec3581a5a9.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0018",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0018_748803ba86.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0019",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0019_28ea2f1f48.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0024",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0024_2d13d0b691.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0029",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0029_87e9c72c2b.npz",
+      "frames": "47"
+    },
+    {
+      "event_id": "safe:portatl_safe_0033",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0033_ded71b54b3.npz",
+      "frames": "46"
+    },
+    {
+      "event_id": "safe:portatl_safe_0034",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0034_b5b86e6aa8.npz",
+      "frames": "45"
+    },
+    {
+      "event_id": "safe:portatl_safe_0043",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0043_eafc04f4e9.npz",
+      "frames": "23"
+    },
+    {
+      "event_id": "safe:portatl_safe_0054",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0054_a4114fffcf.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0058",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0058_4068717525.npz",
+      "frames": "38"
+    },
+    {
+      "event_id": "safe:portatl_safe_0077",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0077_7447e83699.npz",
+      "frames": "39"
+    },
+    {
+      "event_id": "safe:portatl_safe_0087",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0087_d3de8620f1.npz",
+      "frames": "1"
+    },
+    {
+      "event_id": "safe:portatl_safe_0088",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0088_bdd473f13f.npz",
+      "frames": "129"
+    },
+    {
+      "event_id": "safe:portatl_safe_0092",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0092_595abeb57c.npz",
+      "frames": "1"
+    },
+    {
+      "event_id": "safe:portatl_safe_0093",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0093_b7c1e44cfe.npz",
+      "frames": "25"
+    },
+    {
+      "event_id": "safe:portatl_safe_0097",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0097_604af0870c.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0103",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0103_e956f3f496.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0106",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0106_e51d348aaf.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0108",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0108_cff97b4a8f.npz",
+      "frames": "40"
+    },
+    {
+      "event_id": "safe:portatl_safe_0112",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0112_b22ad6aac2.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0114",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0114_cd4239d372.npz",
+      "frames": "32"
+    },
+    {
+      "event_id": "safe:portatl_safe_0122",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0122_c41e903dc7.npz",
+      "frames": "57"
+    },
+    {
+      "event_id": "safe:portatl_safe_0124",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0124_dfa7fc32a9.npz",
+      "frames": "34"
+    },
+    {
+      "event_id": "safe:portatl_safe_0144",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0144_e6d18128d1.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0145",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0145_a61a4c32d3.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0146",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0146_367bb91f7c.npz",
+      "frames": "283"
+    },
+    {
+      "event_id": "safe:portatl_safe_0150",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0150_f4867a39e2.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0153",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0153_075dbceff2.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0164",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0164_7932664fc8.npz",
+      "frames": "45"
+    },
+    {
+      "event_id": "safe:portatl_safe_0172",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0172_cb8c82ca91.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0178",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0178_8c03a000f2.npz",
+      "frames": "30"
+    },
+    {
+      "event_id": "safe:portatl_safe_0182",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0182_88c60a9dec.npz",
+      "frames": "29"
+    },
+    {
+      "event_id": "safe:portatl_safe_0187",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0187_d906afc419.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0192",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0192_d5d87ef0bf.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0193",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0193_4e6643bd03.npz",
+      "frames": "31"
+    },
+    {
+      "event_id": "safe:portatl_safe_0200",
+      "class_label": "safe",
+      "label_id": "0",
+      "split": "val",
+      "tensor_path": "<REPO_ROOT>\\processed\\atl_tensors\\safe_portatl_safe_0200_679b850d56.npz",
+      "frames": "1028"
+    }
+  ]
+}

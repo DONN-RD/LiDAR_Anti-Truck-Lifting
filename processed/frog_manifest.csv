@@ -1,0 +1,3 @@
+dataset,path,rel_path,file_ext,file_size_bytes,mtime_iso,sample_id,possible_sequence_id,possible_timestamp,timestamp_source,split_hint,sha1_path
+frog,<REPO_ROOT>\data_2\frog\frog_11-36_12-43_train_val.h5,frog_11-36_12-43_train_val.h5,.h5,360143428,2026-06-11T08:51:36,frog_11-36_12-43_train_val,,,,train+val,79803006c851
+frog,<REPO_ROOT>\data_2\frog\frog_16-41_test.h5,frog_16-41_test.h5,.h5,148746736,2026-06-11T08:51:48,frog_16-41_test,,,,test,4479c4e06743

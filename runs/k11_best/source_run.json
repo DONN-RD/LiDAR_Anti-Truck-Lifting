@@ -1,0 +1,7 @@
+{
+  "source_run_dir": "runs\\k12_keyframe_ablation_saliency_k8_tcn_seed0_fold00",
+  "checkpoint": "best.pt",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "expected_keyframes": 8
+}

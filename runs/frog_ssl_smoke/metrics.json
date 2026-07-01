@@ -1,0 +1,8 @@
+{
+  "dataset_scans": 2048,
+  "train_scans": 1844,
+  "val_scans": 204,
+  "steps": 20,
+  "best_loss": 0.006800866220146418,
+  "device": "cuda"
+}

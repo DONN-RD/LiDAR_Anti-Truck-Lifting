@@ -1,0 +1,16 @@
+{
+  "threshold": 0.5,
+  "tp": 2,
+  "fp": 0,
+  "tn": 40,
+  "fn": 1,
+  "alarm_recall": 0.6666666666666666,
+  "safe_false_alarm_rate": 0.0,
+  "balanced_accuracy": 0.8333333333333333,
+  "f1": 0.8,
+  "auroc": 1.0,
+  "auprc": 1.0,
+  "device": "cuda",
+  "checkpoint": "<REPO_ROOT>\\runs\\acml_full_20260626_102640_frog_ssl_cnn_tcn_seed4\\best.pt",
+  "eval_rows": 43
+}

@@ -1,0 +1,4 @@
+run_name,mode,model,scope,events,alarm_recall,safe_false_alarm_rate,balanced_accuracy,auprc
+semantic_multitask_atl_aux_p0_saliency_smoke_transformer,semantic_aux,transformer,all_events,41,1.0,1.0,0.5,0.09090909090909091
+semantic_multitask_atl_aux_p0_saliency_smoke_transformer,semantic_aux,transformer,semantic_gold_events,11,1.0,1.0,0.5,0.2
+semantic_multitask_atl_aux_p0_saliency_smoke_transformer,semantic_aux,transformer,beam_semantics,55,,,0.18675051741455148,0.13871378553307026

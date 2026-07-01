@@ -1,0 +1,5 @@
+variant,model,seed,policy,notify_threshold,stop_threshold,notification_alarm_detected,false_notifications,notification_recall,false_notification_rate,stop_alarm_detected,false_stops,stop_recall,false_stop_rate,unknown_alarm_count,unknown_safe_count,unknown_rate,false_notification_upper95,false_stop_upper95,source_table,x_rate,y_recall,point_type
+saliency_k8,tcn,0.0,single_default05,0.5,0.5,13/13,18/520,1.0,0.034615385,13/13,18/520,1.0,0.034615385,0.0,0.0,0.0,0.050900265,0.050900265,reports/tables/table_k14_layered_policy.csv,3.4615384999999996,100.0,single threshold
+saliency_k8,tcn,0.0,single_k5_false_stop,0.9713974,0.9713974,11/13,9/520,0.846153846,0.017307692,11/13,9/520,0.846153846,0.017307692,0.0,0.0,0.0,0.03000769,0.03000769,reports/tables/table_k14_layered_policy.csv,1.7307692,84.6153846,single threshold
+,,,layered_recall1_notify_k5_stop,,,,,,,,,,,,,,,,,2.5,100.0,layered notify
+,,,layered_recall1_notify_k5_stop,,,,,,,,,,,,,,,,,1.7307692,84.6153846,layered stop

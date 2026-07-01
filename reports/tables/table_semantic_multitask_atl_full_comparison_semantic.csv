@@ -1,0 +1,3 @@
+run_name,mode,model,semantic_keyframes,semantic_accuracy,semantic_macro_f1,semantic_mean_iou
+semantic_multitask_atl_event_only_full,event_only,cnn,0,,,
+semantic_multitask_atl_aux_full,semantic_aux,cnn,55,0.906111,0.597129,0.533132

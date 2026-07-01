@@ -1,0 +1,13 @@
+{
+  "threshold": 0.805538223815918,
+  "tp": 0,
+  "fp": 0,
+  "tn": 40,
+  "fn": 3,
+  "alarm_recall": 0.0,
+  "safe_false_alarm_rate": 0.0,
+  "balanced_accuracy": 0.5,
+  "f1": 0.0,
+  "auroc": 0.9583333333333333,
+  "auprc": 0.5333333333333333
+}

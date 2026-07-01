@@ -1,0 +1,17 @@
+feature,importance
+frames,0.29504739
+side_delta_mean,0.15596376
+side_slope_max,0.11022169
+side_delta_max,0.08777986
+gap_p95,0.07410830
+side_delta_change_mean,0.05930494
+side_delta_change_max,0.05717638
+side_slope_mean,0.04968997
+gap_mean,0.03751941
+gap_max,0.02636090
+scan_discontinuity_mean,0.02342152
+scan_discontinuity_max,0.02340588
+height_min_mm,0.00000000
+height_max_mm,0.00000000
+height_span_mm,0.00000000
+height_slope_mm_per_frame,0.00000000

@@ -1,0 +1,16 @@
+{
+  "run_dir": "runs\\k11_saliency_loao_tcn_seed0_fold06",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "device": "cuda",
+  "train_events": 130,
+  "val_events": 42,
+  "train_semantic_events": 36,
+  "val_semantic_events": 10,
+  "semantic_gold_events_total": 63,
+  "best_val_loss": 0.19188587615887323,
+  "best_checkpoint": "runs\\k11_saliency_loao_tcn_seed0_fold06\\best.pt",
+  "semantic_loss_weight": 0.2,
+  "event_weight_table": "",
+  "weighted_train_events": 0
+}

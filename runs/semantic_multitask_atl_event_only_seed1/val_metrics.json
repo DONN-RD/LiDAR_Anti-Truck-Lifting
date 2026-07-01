@@ -1,0 +1,41 @@
+{
+  "run_dir": "runs\\semantic_multitask_atl_event_only_seed1",
+  "checkpoint": "runs\\semantic_multitask_atl_event_only_seed1\\best.pt",
+  "split": "val",
+  "mode": "event_only",
+  "model": "cnn",
+  "events": 43,
+  "semantic_gold_events": 12,
+  "semantic_gold_keyframes": 0,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 3,
+    "fp": 2,
+    "tn": 38,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.05,
+    "balanced_accuracy": 0.975,
+    "f1": 0.75,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 3,
+    "fp": 2,
+    "tn": 7,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.2222222222222222,
+    "balanced_accuracy": 0.8888888888888888,
+    "f1": 0.75,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "semantic_metrics": {
+    "accuracy": null,
+    "macro_f1": null,
+    "mean_iou": null
+  }
+}

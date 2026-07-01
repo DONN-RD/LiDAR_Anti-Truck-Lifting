@@ -1,0 +1,11 @@
+claim,status,evidence
+saliency_k8 recovers P0 under full LOAO K12,supported,table4_k12_keyframe_ablation.csv
+K14 layered policy preserves notification recall with lower false-stop operating point,supported_development,table6_k14_risk_operating_policy.csv
+current semantic auxiliary labels cause saliency_k8 gain,not_supported,table5_k13_semantic_aux_ablation.csv
+model is robust to perturbations,not_supported,table7_k15_robustness.csv
+few-shot training is stable enough to replace full LOAO evidence,not_supported,table8_k16_fewshot.csv
+ONNX FP32 CPU latency and size are reportable,supported,table9_k17_deployment.csv
+ONNX INT8 QLinear CPU latency is reportable for this run,supported,table9_k17_deployment.csv
+FP16 speedup is reportable,not_supported,table9_k17_deployment.csv
+field-certified 0.001 false-alarm risk,not_supported,no field trial; exact risk bounds only
+replay/live equivalence,not_supported,domain-gap protocol only

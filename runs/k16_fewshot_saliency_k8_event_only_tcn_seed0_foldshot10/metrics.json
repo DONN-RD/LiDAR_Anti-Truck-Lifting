@@ -1,0 +1,17 @@
+{
+  "run_dir": "runs\\k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot10",
+  "mode": "event_only",
+  "model": "tcn",
+  "device": "cuda",
+  "train_events": 130,
+  "val_events": 41,
+  "train_semantic_events": 37,
+  "val_semantic_events": 14,
+  "semantic_gold_events_total": 63,
+  "best_val_loss": 0.01975298176209132,
+  "best_checkpoint": "runs\\k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot10\\best.pt",
+  "semantic_loss_weight": 0.0,
+  "event_weight_table": "",
+  "weighted_train_events": 0,
+  "expected_keyframes": 8
+}

@@ -1,0 +1,12 @@
+seed,policy,failure_type,event_id,class_label,event_score,semantic_score,semantic_margin_threshold,has_semantics
+1,event_only_default05,false_alarm,safe:portatl_safe_0038,safe,0.517404,0.059463,0.956002,True
+1,semantic_confirm_event05_aux_margin,miss,alarm:portatl_alarm_0001,alarm,0.886153,0.915115,0.956002,True
+2,event_only_default05,false_alarm,safe:portatl_safe_0197,safe,0.999565,0.999553,0.520168,True
+2,event_only_default05,false_alarm,safe:portatl_safe_0199,safe,0.991681,0.998493,0.520168,True
+2,semantic_aux_default05,false_alarm,safe:portatl_safe_0197,safe,0.999565,0.999553,0.520168,True
+2,semantic_aux_default05,false_alarm,safe:portatl_safe_0199,safe,0.991681,0.998493,0.520168,True
+2,semantic_confirm_event05_aux_margin,false_alarm,safe:portatl_safe_0197,safe,0.999565,0.999553,0.520168,True
+2,semantic_confirm_event05_aux_margin,false_alarm,safe:portatl_safe_0199,safe,0.991681,0.998493,0.520168,True
+3,event_only_default05,false_alarm,safe:portatl_safe_0200,safe,0.915559,0.819777,0.946866,True
+3,semantic_aux_default05,false_alarm,safe:portatl_safe_0200,safe,0.915559,0.819777,0.946866,True
+4,semantic_confirm_event05_aux_margin,miss,alarm:portatl_alarm_0012,alarm,0.997728,0.845827,0.971400,True

@@ -1,0 +1,16 @@
+{
+  "threshold": 0.5,
+  "tp": 1,
+  "fp": 1,
+  "tn": 0,
+  "fn": 0,
+  "alarm_recall": 1.0,
+  "safe_false_alarm_rate": 1.0,
+  "balanced_accuracy": 0.5,
+  "f1": 0.6666666666666666,
+  "auroc": 1.0,
+  "auprc": 1.0,
+  "device": "cuda",
+  "checkpoint": "<REPO_ROOT>\\runs\\acml_full_20260626_084455_cnn1d_seed0\\best.pt",
+  "eval_rows": 2
+}

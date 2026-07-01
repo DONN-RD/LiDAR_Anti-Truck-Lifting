@@ -1,0 +1,6 @@
+variant,keyframes,model,seed,folds,alarm_detected,false_alarms,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,miss_upper95,false_alarm_upper95,p0_score,p0_detected,missed_alarm_events,source_table,recovered_alarms
+fixed_k5,5,tcn,0,13,10/13,25/520,0.769231,0.048077,0.860577,0.416667,0.49465,0.066503,0.437247,no,alarm:portatl_alarm_0001;alarm:portatl_alarm_0005;alarm:portatl_alarm_0008,reports/tables/table_k12_keyframe_ablation_summary.csv,10.0
+uniform_k5,5,tcn,0,13,11/13,17/520,0.846154,0.032692,0.906731,0.536585,0.410099,0.048635,0.337562,no,alarm:portatl_alarm_0001;alarm:portatl_alarm_0005,reports/tables/table_k12_keyframe_ablation_summary.csv,11.0
+saliency_k5,5,tcn,0,13,10/13,16/520,0.769231,0.030769,0.869231,0.512821,0.49465,0.046359,0.300532,no,alarm:portatl_alarm_0001;alarm:portatl_alarm_0002;alarm:portatl_alarm_0004,reports/tables/table_k12_keyframe_ablation_summary.csv,10.0
+saliency_k8,8,tcn,0,13,13/13,18/520,1.0,0.034615,0.982692,0.590909,0.205817,0.0509,0.911111,yes,,reports/tables/table_k12_keyframe_ablation_summary.csv,13.0
+saliency_window_k12,12,tcn,0,13,10/13,12/520,0.769231,0.023077,0.873077,0.571429,0.49465,0.037122,0.938882,yes,alarm:portatl_alarm_0006;alarm:portatl_alarm_0007;alarm:portatl_alarm_0008,reports/tables/table_k12_keyframe_ablation_summary.csv,10.0

@@ -1,0 +1,15 @@
+mode: "full"
+seed_list: [0, 1, 2]
+num_workers: 0
+alarm_shots: [5, 7, 10, 12]
+safe_test_per_split: 40
+safe_val_per_split: 40
+alarm_val_per_split: 1
+epochs: 120
+max_steps: null
+batch_size: 16
+lr: 0.001
+model_list: ["tcn"]
+mode_list: ["event_only"]
+threshold: 0.5
+device: "auto"

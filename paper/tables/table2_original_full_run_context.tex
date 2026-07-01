@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{lllllllll}
+\toprule
+method\_family & seeds\_or\_rows & mean\_alarm\_recall & mean\_safe\_false\_alarm\_rate & mean\_balanced\_accuracy & std\_balanced\_accuracy & mean\_f1 & mean\_auprc & source\_table \\
+\midrule
+Classical RF & 5 & 0.533334 & 0.005000 & 0.764166 & 0.147773 & 0.613333 & 0.812222 & reports/tables/table2\_main\_results.csv \\
+Rule baseline & 5 & 0.000000 & 0.000000 & 0.500000 & 0.000000 & 0.000000 & 0.495222 & reports/tables/table2\_main\_results.csv \\
+cnn1d & 5 & 0.800000 & 0.010000 & 0.895000 & 0.145249 & 0.810000 & 0.946667 & reports/tables/table2\_main\_results.csv \\
+cnn\_tcn & 5 & 0.733333 & 0.020000 & 0.856667 & 0.127666 & 0.720000 & 0.917778 & reports/tables/table2\_main\_results.csv \\
+cnn\_transformer & 5 & 0.666667 & 0.015000 & 0.825833 & 0.163893 & 0.690000 & 0.868571 & reports/tables/table2\_main\_results.csv \\
+frog\_ssl\_cnn1d & 5 & 0.666667 & 0.010000 & 0.828333 & 0.160684 & 0.710000 & 0.944445 & reports/tables/table2\_main\_results.csv \\
+frog\_ssl\_cnn\_tcn & 5 & 0.666667 & 0.025000 & 0.820833 & 0.196718 & 0.595714 & 0.918572 & reports/tables/table2\_main\_results.csv \\
+frog\_ssl\_cnn\_transformer & 5 & 0.666667 & 0.020000 & 0.823333 & 0.199426 & 0.624286 & 0.773333 & reports/tables/table2\_main\_results.csv \\
+ours\_sem\_motion & 5 & 0.800000 & 0.015000 & 0.892500 & 0.081138 & 0.801429 & 0.917778 & reports/tables/table2\_main\_results.csv \\
+\bottomrule
+\end{tabular}
+\caption{Original full-run context}
+\label{tab:context}
+\end{table}

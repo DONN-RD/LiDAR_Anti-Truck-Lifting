@@ -1,0 +1,14 @@
+loao_id,heldout_alarm,val_alarm,split_path,train_alarm,val_alarm_count,test_alarm,train_safe,val_safe,test_safe
+00,alarm:portatl_alarm_0001,alarm:portatl_alarm_0002,processed\splits\semantic_loao\loao_00_split.csv,11,1,1,120,40,40
+01,alarm:portatl_alarm_0002,alarm:portatl_alarm_0003,processed\splits\semantic_loao\loao_01_split.csv,11,1,1,120,40,40
+02,alarm:portatl_alarm_0003,alarm:portatl_alarm_0004,processed\splits\semantic_loao\loao_02_split.csv,11,1,1,120,40,40
+03,alarm:portatl_alarm_0004,alarm:portatl_alarm_0005,processed\splits\semantic_loao\loao_03_split.csv,11,1,1,120,40,40
+04,alarm:portatl_alarm_0005,alarm:portatl_alarm_0006,processed\splits\semantic_loao\loao_04_split.csv,11,1,1,120,40,40
+05,alarm:portatl_alarm_0006,alarm:portatl_alarm_0007,processed\splits\semantic_loao\loao_05_split.csv,11,1,1,120,40,40
+06,alarm:portatl_alarm_0007,alarm:portatl_alarm_0008,processed\splits\semantic_loao\loao_06_split.csv,11,1,1,120,40,40
+07,alarm:portatl_alarm_0008,alarm:portatl_alarm_0009,processed\splits\semantic_loao\loao_07_split.csv,11,1,1,120,40,40
+08,alarm:portatl_alarm_0009,alarm:portatl_alarm_0010,processed\splits\semantic_loao\loao_08_split.csv,11,1,1,120,40,40
+09,alarm:portatl_alarm_0010,alarm:portatl_alarm_0011,processed\splits\semantic_loao\loao_09_split.csv,11,1,1,120,40,40
+10,alarm:portatl_alarm_0011,alarm:portatl_alarm_0012,processed\splits\semantic_loao\loao_10_split.csv,11,1,1,120,40,40
+11,alarm:portatl_alarm_0012,alarm:portatl_alarm_0013,processed\splits\semantic_loao\loao_11_split.csv,11,1,1,120,40,40
+12,alarm:portatl_alarm_0013,alarm:portatl_alarm_0001,processed\splits\semantic_loao\loao_12_split.csv,11,1,1,120,40,40

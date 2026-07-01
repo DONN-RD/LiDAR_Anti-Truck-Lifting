@@ -1,0 +1,3 @@
+No open-source license has been attached by this packaging script.
+
+Choose and add a repository license before publishing the package on GitHub.

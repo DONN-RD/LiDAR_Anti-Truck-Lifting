@@ -1,0 +1,10 @@
+figure,path,exists
+fig1_system_overview.pdf,<REPO_ROOT>\paper\figures\fig1_system_overview.pdf,yes
+fig2_data_protocol.pdf,<REPO_ROOT>\paper\figures\fig2_data_protocol.pdf,yes
+fig3_k11_alarm_score_heatmap.pdf,<REPO_ROOT>\paper\figures\fig3_k11_alarm_score_heatmap.pdf,yes
+fig4_k11_recall_far_curve.pdf,<REPO_ROOT>\paper\figures\fig4_k11_recall_far_curve.pdf,yes
+fig5_k12_keyframe_ablation.pdf,<REPO_ROOT>\paper\figures\fig5_k12_keyframe_ablation.pdf,yes
+fig6_k13_semantic_aux_ablation.pdf,<REPO_ROOT>\paper\figures\fig6_k13_semantic_aux_ablation.pdf,yes
+fig7_k14_layered_policy.pdf,<REPO_ROOT>\paper\figures\fig7_k14_layered_policy.pdf,yes
+fig8_k15_robustness.pdf,<REPO_ROOT>\paper\figures\fig8_k15_robustness.pdf,yes
+fig9_k17_deployment_latency.pdf,<REPO_ROOT>\paper\figures\fig9_k17_deployment_latency.pdf,yes

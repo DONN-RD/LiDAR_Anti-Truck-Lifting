@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{lllllllllllllll}
+\toprule
+artifact & precision & status & source\_run\_dir & artifact\_path & model\_size\_mb & latency\_p50\_ms & latency\_p95\_ms & throughput\_fps & speedup\_vs\_torch\_fp32 & max\_abs\_diff\_vs\_onnx\_fp32 & allowed\_claim & error\_type & error & source\_table \\
+\midrule
+pytorch\_fp32 & PyTorch FP32 & measured & runs\textbackslash\{\}k12\_keyframe\_ablation\_saliency\_k8\_tcn\_seed0\_fold00 & runs\textbackslash\{\}k12\_keyframe\_ablation\_saliency\_k8\_tcn\_seed0\_fold00\textbackslash\{\}best.pt & 1.172323 & 6.278750 & 6.875795 & 159.267373 &  &  & baseline runtime only &  &  & reports/tables/table\_k17\_deployment\_saliency\_tcn.csv \\
+onnx\_fp32 & ONNX FP32 & measured & runs\textbackslash\{\}k12\_keyframe\_ablation\_saliency\_k8\_tcn\_seed0\_fold00 & runs\textbackslash\{\}k11\_best\textbackslash\{\}model.onnx & 1.156022 & 1.685750 & 4.425370 & 593.207781 & 3.724603 & 0.000013 & latency and size reportable &  &  & reports/tables/table\_k17\_deployment\_saliency\_tcn.csv \\
+onnx\_fp16 & ONNX FP16 & unsupported & runs\textbackslash\{\}k12\_keyframe\_ablation\_saliency\_k8\_tcn\_seed0\_fold00 & runs\textbackslash\{\}k11\_best\textbackslash\{\}model\_fp16.onnx &  &  &  &  &  &  & not generated; no speed claim & MissingDependency & onnxconverter\_common is not installed & reports/tables/table\_k17\_deployment\_saliency\_tcn.csv \\
+onnx\_int8\_qlinear & ONNX INT8 QLinear & measured & runs\textbackslash\{\}k12\_keyframe\_ablation\_saliency\_k8\_tcn\_seed0\_fold00 & runs\textbackslash\{\}k11\_best\textbackslash\{\}model\_int8\_qlinear.onnx & 0.325122 & 1.470550 & 2.131970 & 680.017697 & 4.269661 & 0.005038 & latency and size reportable &  &  & reports/tables/table\_k17\_deployment\_saliency\_tcn.csv \\
+\bottomrule
+\end{tabular}
+\caption{K17 deployment artifacts}
+\label{tab:k17}
+\end{table}

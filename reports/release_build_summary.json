@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-07-01T15:04:50",
+  "release_dir": "release/acml_github_open_source_20260701",
+  "zip_path": "release/acml_github_open_source_20260701.zip",
+  "port_events": 213,
+  "alarm_events": 13,
+  "safe_events": 200,
+  "copied_counts": {
+    "scripts": 141,
+    "src": 19,
+    "configs": 15,
+    "docs": 2,
+    "processed": 109,
+    "labels": 5,
+    "reports": 962,
+    "runs": 3397,
+    "paper": 116,
+    "port_raw_events": 213,
+    "frog_h5": 2
+  },
+  "privacy_scan_findings": 0
+}

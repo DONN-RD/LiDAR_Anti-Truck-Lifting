@@ -1,0 +1,14 @@
+{
+  "run_dir": "runs\\semantic_beam_head_smoke",
+  "model": "cnn",
+  "device": "cuda",
+  "train_events": 12,
+  "val_events": 4,
+  "test_events": 4,
+  "train_tasks": 60,
+  "val_tasks": 20,
+  "input_channels": 2,
+  "use_position_channel": true,
+  "best_val_macro_f1": 0.2129549891453664,
+  "best_checkpoint": "runs\\semantic_beam_head_smoke\\best.pt"
+}

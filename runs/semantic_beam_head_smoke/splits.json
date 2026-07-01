@@ -1,0 +1,28 @@
+{
+  "train": [
+    "alarm:portatl_alarm_0001",
+    "alarm:portatl_alarm_0002",
+    "alarm:portatl_alarm_0003",
+    "alarm:portatl_alarm_0005",
+    "safe:portatl_safe_0001",
+    "safe:portatl_safe_0002",
+    "safe:portatl_safe_0012",
+    "safe:portatl_safe_0048",
+    "safe:portatl_safe_0049",
+    "safe:portatl_safe_0061",
+    "safe:portatl_safe_0062",
+    "safe:portatl_safe_0064"
+  ],
+  "val": [
+    "alarm:portatl_alarm_0006",
+    "safe:portatl_safe_0019",
+    "safe:portatl_safe_0034",
+    "safe:portatl_safe_0038"
+  ],
+  "test": [
+    "alarm:portatl_alarm_0004",
+    "safe:portatl_safe_0028",
+    "safe:portatl_safe_0035",
+    "safe:portatl_safe_0063"
+  ]
+}

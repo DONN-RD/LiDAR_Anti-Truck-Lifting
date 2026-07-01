@@ -1,0 +1,4 @@
+run_name,mode,model,scope,events,alarm_recall,safe_false_alarm_rate,balanced_accuracy,auprc
+k12_keyframe_ablation_fixed_k5_tcn_seed0_fold07,semantic_aux,tcn,all_events,41,0.0,0.025,0.4875,0.5
+k12_keyframe_ablation_fixed_k5_tcn_seed0_fold07,semantic_aux,tcn,semantic_gold_events,10,0.0,0.1111111111111111,0.4444444444444444,0.5
+k12_keyframe_ablation_fixed_k5_tcn_seed0_fold07,semantic_aux,tcn,beam_semantics,50,,,0.6815067429238437,0.617208603993353

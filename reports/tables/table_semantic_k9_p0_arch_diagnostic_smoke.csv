@@ -1,0 +1,4 @@
+run_name,model,mode,epochs,event_weight_table,heldout_event,heldout_score,heldout_detected,false_alarms,test_safe,test_alarm_recall,test_far,test_ba,semantic_macro_f1,semantic_mean_iou,run_dir
+semantic_multitask_atl_aux_p0_diag_smoke_cnn,cnn,semantic_aux,2,,alarm:portatl_alarm_0001,0.8185705542564392,yes,40,40,1.0,1.0,0.5,0.16702523840255198,0.11800511550096782,runs\semantic_multitask_atl_aux_p0_diag_smoke_cnn
+semantic_multitask_atl_aux_p0_diag_smoke_tcn,tcn,semantic_aux,2,,alarm:portatl_alarm_0001,0.39418768882751465,no,2,40,0.0,0.05,0.475,0.29030700023103867,0.22334534023038502,runs\semantic_multitask_atl_aux_p0_diag_smoke_tcn
+semantic_multitask_atl_aux_p0_diag_smoke_transformer,transformer,semantic_aux,2,,alarm:portatl_alarm_0001,0.9591620564460754,yes,40,40,1.0,1.0,0.5,0.18719853916313203,0.1392066068147124,runs\semantic_multitask_atl_aux_p0_diag_smoke_transformer

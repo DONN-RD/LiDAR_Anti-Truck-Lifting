@@ -1,0 +1,4 @@
+variant,model,seed,threshold,alarm_detected,false_alarms,alarm_recall,safe_false_alarm_rate,balanced_accuracy
+event_only,tcn,0,0.698504329,13/13,20/520,1.000000000,0.038461538,0.980769231
+human_semantic_aux,tcn,0,0.020232670,13/13,121/520,1.000000000,0.232692308,0.883653846
+shuffled_semantic_aux,tcn,0,0.066258222,13/13,58/520,1.000000000,0.111538462,0.944230769

@@ -1,0 +1,5 @@
+keyframe_variant,mode,model,alarm_shots,seeds,alarm_detected_total,false_alarms_total,alarm_recall_mean,alarm_recall_std,safe_false_alarm_rate_mean,safe_false_alarm_rate_std,balanced_accuracy_mean,balanced_accuracy_std,f1_mean,false_alarms_mean,p0_test_seeds,p0_detected_test_seeds,train_alarm_mean,test_alarm_mean,test_safe_mean
+saliency_k8,event_only,tcn,5,3,14/21,3/120,0.666667,0.329915,0.025,0.025,0.820833,0.154258,0.700529,1.0,3,2/3,5.0,7.0,40.0
+saliency_k8,event_only,tcn,7,3,9/15,1/120,0.6,0.2,0.008333,0.014434,0.795833,0.10026,0.708995,0.333333,1,0/1,7.0,5.0,40.0
+saliency_k8,event_only,tcn,10,3,4/6,2/120,0.666667,0.288675,0.016667,0.014434,0.825,0.140868,0.655556,0.666667,0,0/0,10.0,2.0,40.0
+saliency_k8,event_only,tcn,12,3,2/3,2/120,0.666667,0.57735,0.016667,0.028868,0.825,0.281736,0.5,0.666667,0,0/0,12.0,1.0,40.0

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Manuscript-level representation labels corresponding to the implementation ablation.}
+\label{tab:acml-v6-representation}
+\begin{tabular}{llll}
+\toprule
+Representation & Alarm recall & False safe & Hard alarm \\
+\midrule
+Fixed progress & 10/13 & 25/520 & missed \\
+Uniform progress & 11/13 & 17/520 & missed \\
+Top-saliency frames & 10/13 & 16/520 & missed \\
+Saliency-guided event & 13/13 & 18/520 & recovered \\
+Local saliency context & 10/13 & 12/520 & recovered \\
+\bottomrule
+\end{tabular}
+\end{table}

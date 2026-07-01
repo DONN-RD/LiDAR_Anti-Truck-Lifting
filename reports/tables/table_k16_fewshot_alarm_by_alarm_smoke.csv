@@ -1,0 +1,8 @@
+keyframe_variant,mode,model,seed,alarm_shots,event_id,score,detected,is_p0,run_name
+saliency_k8,event_only,tcn,0,5,alarm:portatl_alarm_0001,0.947355,yes,yes,k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot05
+saliency_k8,event_only,tcn,0,5,alarm:portatl_alarm_0002,0.947453,yes,no,k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot05
+saliency_k8,event_only,tcn,0,5,alarm:portatl_alarm_0004,0.947301,yes,no,k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot05
+saliency_k8,event_only,tcn,0,5,alarm:portatl_alarm_0005,0.947305,yes,no,k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot05
+saliency_k8,event_only,tcn,0,5,alarm:portatl_alarm_0008,0.947173,yes,no,k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot05
+saliency_k8,event_only,tcn,0,5,alarm:portatl_alarm_0009,0.947371,yes,no,k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot05
+saliency_k8,event_only,tcn,0,5,alarm:portatl_alarm_0010,0.947358,yes,no,k16_fewshot_saliency_k8_event_only_tcn_seed0_foldshot05

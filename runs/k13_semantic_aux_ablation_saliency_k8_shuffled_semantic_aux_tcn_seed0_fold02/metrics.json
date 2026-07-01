@@ -1,0 +1,17 @@
+{
+  "run_dir": "runs\\k13_semantic_aux_ablation_saliency_k8_shuffled_semantic_aux_tcn_seed0_fold02",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "device": "cuda",
+  "train_events": 130,
+  "val_events": 42,
+  "train_semantic_events": 39,
+  "val_semantic_events": 12,
+  "semantic_gold_events_total": 63,
+  "best_val_loss": 0.44946490228176117,
+  "best_checkpoint": "runs\\k13_semantic_aux_ablation_saliency_k8_shuffled_semantic_aux_tcn_seed0_fold02\\best.pt",
+  "semantic_loss_weight": 0.2,
+  "event_weight_table": "",
+  "weighted_train_events": 0,
+  "expected_keyframes": 8
+}

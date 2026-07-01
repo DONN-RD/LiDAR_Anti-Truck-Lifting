@@ -1,0 +1,4 @@
+keyframe_variant,semantic_variant,model,seed,folds,alarm_detected,false_alarms,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,miss_upper95,false_alarm_upper95,p0_score,p0_detected,missed_alarm_events
+saliency_k8,event_only,tcn,0,13,13/13,31/520,1.0,0.059615,0.970192,0.45614,0.205817,0.079612,0.698504,yes,
+saliency_k8,human_semantic_aux,tcn,0,13,11/13,18/520,0.846154,0.034615,0.905769,0.52381,0.410099,0.0509,0.020233,no,alarm:portatl_alarm_0001;alarm:portatl_alarm_0012
+saliency_k8,shuffled_semantic_aux,tcn,0,13,12/13,20/520,0.923077,0.038462,0.942308,0.533333,0.31634,0.0554,0.066258,no,alarm:portatl_alarm_0001

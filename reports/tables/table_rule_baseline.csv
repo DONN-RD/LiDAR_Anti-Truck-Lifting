@@ -1,0 +1,2 @@
+method,threshold,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,auroc,auprc,detection_height_latency_mm,tp,fp,tn,fn
+Rule baseline,0.805538,0.000000,0.000000,0.500000,0.000000,0.958333,0.533333,,0,0,40,3

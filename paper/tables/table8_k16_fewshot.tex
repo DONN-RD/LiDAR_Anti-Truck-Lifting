@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{lllllllllllllllllllll}
+\toprule
+keyframe\_variant & mode & model & alarm\_shots & seeds & alarm\_detected\_total & false\_alarms\_total & alarm\_recall\_mean & alarm\_recall\_std & safe\_false\_alarm\_rate\_mean & safe\_false\_alarm\_rate\_std & balanced\_accuracy\_mean & balanced\_accuracy\_std & f1\_mean & false\_alarms\_mean & p0\_test\_seeds & p0\_detected\_test\_seeds & train\_alarm\_mean & test\_alarm\_mean & test\_safe\_mean & source\_table \\
+\midrule
+saliency\_k8 & event\_only & tcn & 5 & 3 & 14/21 & 3/120 & 0.666667 & 0.329915 & 0.025000 & 0.025000 & 0.820833 & 0.154258 & 0.700529 & 1.000000 & 3 & 2/3 & 5.00 & 7.00 & 40.00 & reports/tables/table\_k16\_fewshot\_summary.csv \\
+saliency\_k8 & event\_only & tcn & 7 & 3 & 9/15 & 1/120 & 0.600000 & 0.200000 & 0.008333 & 0.014434 & 0.795833 & 0.100260 & 0.708995 & 0.333333 & 1 & 0/1 & 7.00 & 5.00 & 40.00 & reports/tables/table\_k16\_fewshot\_summary.csv \\
+saliency\_k8 & event\_only & tcn & 10 & 3 & 4/6 & 2/120 & 0.666667 & 0.288675 & 0.016667 & 0.014434 & 0.825000 & 0.140868 & 0.655556 & 0.666667 & 0 & 0/0 & 10.00 & 2.00 & 40.00 & reports/tables/table\_k16\_fewshot\_summary.csv \\
+saliency\_k8 & event\_only & tcn & 12 & 3 & 2/3 & 2/120 & 0.666667 & 0.577350 & 0.016667 & 0.028868 & 0.825000 & 0.281736 & 0.500000 & 0.666667 & 0 & 0/0 & 12.00 & 1.00 & 40.00 & reports/tables/table\_k16\_fewshot\_summary.csv \\
+\bottomrule
+\end{tabular}
+\caption{K16 few-shot supplementary validation}
+\label{tab:k16}
+\end{table}

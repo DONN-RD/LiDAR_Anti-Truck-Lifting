@@ -1,0 +1,3 @@
+comparison,delta_alarm_recall,delta_false_alarm_rate,delta_balanced_accuracy,human_p0_detected,other_p0_detected
+human_semantic_aux_minus_event_only,-0.153846,-0.025000,-0.064423,no,yes
+human_semantic_aux_minus_shuffled_semantic_aux,-0.076923,-0.003847,-0.036539,no,no

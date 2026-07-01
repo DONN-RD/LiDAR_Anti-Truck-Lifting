@@ -1,0 +1,18 @@
+mode: "full"
+seed_list: [0, 1, 2]
+num_workers: 0
+safe_test_per_fold: 40
+safe_val_per_fold: 40
+alarm_val_per_fold: 2
+epochs: 120
+batch_size: 16
+lr: 0.001
+weight_decay: 0.0001
+bootstrap: 1000
+k12_keyframe_variants: ["fixed_k5", "uniform_k5", "saliency_k5", "saliency_k8", "saliency_window_k12"]
+k13_semantic_variants: ["event_only", "semantic_aux", "pseudo_semantic_aux", "human_semantic_aux", "shuffled_semantic_aux"]
+k14_policy_variants: ["score_default05", "recall1_threshold", "semantic_confirm", "noisy_or_frame_pooling", "topk_frame_pooling"]
+k15_range_noise_std: [0.0, 0.01, 0.03, 0.05]
+k15_beam_dropout_rate: [0.0, 0.05, 0.10, 0.20]
+k15_frame_dropout_rate: [0.0, 0.10, 0.20]
+k16_fewshot_alarm_shots: [5, 7, 10, 12]

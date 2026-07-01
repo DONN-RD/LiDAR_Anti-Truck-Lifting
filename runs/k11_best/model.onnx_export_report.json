@@ -1,0 +1,7 @@
+{
+  "source": "scripts/126_k17_deployment_report.py",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "expected_keyframes": 8,
+  "opset": 17
+}

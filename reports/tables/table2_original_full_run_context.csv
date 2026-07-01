@@ -1,0 +1,10 @@
+method_family,seeds_or_rows,mean_alarm_recall,mean_safe_false_alarm_rate,mean_balanced_accuracy,std_balanced_accuracy,mean_f1,mean_auprc,source_table
+Classical RF,5,0.533334,0.005000,0.764166,0.147773,0.613333,0.812222,reports/tables/table2_main_results.csv
+Rule baseline,5,0.000000,0.000000,0.500000,0.000000,0.000000,0.495222,reports/tables/table2_main_results.csv
+cnn1d,5,0.800000,0.010000,0.895000,0.145249,0.810000,0.946667,reports/tables/table2_main_results.csv
+cnn_tcn,5,0.733333,0.020000,0.856667,0.127666,0.720000,0.917778,reports/tables/table2_main_results.csv
+cnn_transformer,5,0.666667,0.015000,0.825833,0.163893,0.690000,0.868571,reports/tables/table2_main_results.csv
+frog_ssl_cnn1d,5,0.666667,0.010000,0.828333,0.160684,0.710000,0.944445,reports/tables/table2_main_results.csv
+frog_ssl_cnn_tcn,5,0.666667,0.025000,0.820833,0.196718,0.595714,0.918572,reports/tables/table2_main_results.csv
+frog_ssl_cnn_transformer,5,0.666667,0.020000,0.823333,0.199426,0.624286,0.773333,reports/tables/table2_main_results.csv
+ours_sem_motion,5,0.800000,0.015000,0.892500,0.081138,0.801429,0.917778,reports/tables/table2_main_results.csv

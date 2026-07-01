@@ -1,0 +1,5 @@
+artifact,precision,status,source_run_dir,artifact_path,model_size_mb,latency_p50_ms,latency_p95_ms,throughput_fps,speedup_vs_torch_fp32,max_abs_diff_vs_onnx_fp32,allowed_claim,error_type,error
+pytorch_fp32,PyTorch FP32,measured,runs\k12_keyframe_ablation_saliency_k8_tcn_seed0_fold00,runs\k12_keyframe_ablation_saliency_k8_tcn_seed0_fold00\best.pt,1.172323,9.157950,23.370515,109.194743,,,baseline runtime only,,
+onnx_fp32,ONNX FP32,measured,runs\k12_keyframe_ablation_saliency_k8_tcn_seed0_fold00,runs\k11_best\model.onnx,1.156022,4.832450,5.287670,206.934373,1.895095,0.000013,latency and size reportable,,
+onnx_fp16,ONNX FP16,unsupported,runs\k12_keyframe_ablation_saliency_k8_tcn_seed0_fold00,runs\k11_best\model_fp16.onnx,,,,,,,not generated; no speed claim,MissingDependency,onnxconverter_common is not installed
+onnx_int8_qlinear,ONNX INT8 QLinear,measured,runs\k12_keyframe_ablation_saliency_k8_tcn_seed0_fold00,runs\k11_best\model_int8_qlinear.onnx,0.325123,2.052800,3.315150,487.139509,4.461199,0.335006,latency and size reportable,,

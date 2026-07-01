@@ -1,0 +1,42 @@
+{
+  "run_dir": "runs\\k13_semantic_aux_ablation_saliency_k8_shuffled_semantic_aux_tcn_seed0_fold10",
+  "checkpoint": "runs\\k13_semantic_aux_ablation_saliency_k8_shuffled_semantic_aux_tcn_seed0_fold10\\best.pt",
+  "split": "test",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "events": 41,
+  "semantic_gold_events": 12,
+  "semantic_gold_keyframes": 60,
+  "event_metrics_all": {
+    "threshold": 0.5,
+    "tp": 1,
+    "fp": 5,
+    "tn": 35,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.125,
+    "balanced_accuracy": 0.9375,
+    "f1": 0.2857142857142857,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "event_metrics_semantic_subset": {
+    "threshold": 0.5,
+    "tp": 1,
+    "fp": 3,
+    "tn": 8,
+    "fn": 0,
+    "alarm_recall": 1.0,
+    "safe_false_alarm_rate": 0.2727272727272727,
+    "balanced_accuracy": 0.8636363636363636,
+    "f1": 0.4,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "semantic_metrics": {
+    "accuracy": 0.8316666666666667,
+    "macro_f1": 0.47481949870024703,
+    "mean_iou": 0.4126376372888947
+  },
+  "expected_keyframes": 8
+}

@@ -1,0 +1,37 @@
+mode: "full"
+run_prefix: "acml_full_20260626_102640"
+limits:
+  events: null
+  alarm_events: null
+  safe_events: null
+  frog_scans: null
+  synthetic_events: null
+  max_steps: null
+train:
+  epochs: 80
+  batch_size: 32
+  num_workers: 2
+  amp: true
+height:
+  validate_events: null
+  max_manual_points: null
+pseudo_label:
+  confidence_min: 0.8
+  key_heights_mm: [0, 300, 500, 650, 800]
+  fallback_progress: [0.0, 0.25, 0.5, 0.75, 1.0]
+gold_label:
+  include_all_alarm: true
+  hard_safe_count: 50
+synthetic:
+  enabled: true
+  methods:
+    - "simple_augmentation"
+    - "physics_counterfactual"
+    - "conditional_vae"
+    - "conditional_gan"
+eval:
+  bootstrap: 1000
+  threshold_points: 1001
+deploy:
+  repeats: 1000
+  batch_size: 1

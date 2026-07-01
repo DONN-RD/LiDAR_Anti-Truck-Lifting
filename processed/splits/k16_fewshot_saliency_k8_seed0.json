@@ -1,0 +1,55 @@
+{
+  "seed": 0,
+  "keyframe_index": "processed\\ablation_indices\\atl_keyframe_index_saliency_k8.csv",
+  "split_dir": "processed\\splits\\k16_fewshot_saliency_k8",
+  "folds": [
+    {
+      "seed": 0,
+      "alarm_shots": 5,
+      "fold": "shot05",
+      "split_path": "processed\\splits\\k16_fewshot_saliency_k8\\seed0_shot05_split.csv",
+      "train_alarm": 5,
+      "val_alarm": 1,
+      "test_alarm": 7,
+      "train_safe": 120,
+      "val_safe": 40,
+      "test_safe": 40
+    },
+    {
+      "seed": 0,
+      "alarm_shots": 7,
+      "fold": "shot07",
+      "split_path": "processed\\splits\\k16_fewshot_saliency_k8\\seed0_shot07_split.csv",
+      "train_alarm": 7,
+      "val_alarm": 1,
+      "test_alarm": 5,
+      "train_safe": 120,
+      "val_safe": 40,
+      "test_safe": 40
+    },
+    {
+      "seed": 0,
+      "alarm_shots": 10,
+      "fold": "shot10",
+      "split_path": "processed\\splits\\k16_fewshot_saliency_k8\\seed0_shot10_split.csv",
+      "train_alarm": 10,
+      "val_alarm": 1,
+      "test_alarm": 2,
+      "train_safe": 120,
+      "val_safe": 40,
+      "test_safe": 40
+    },
+    {
+      "seed": 0,
+      "alarm_shots": 12,
+      "fold": "shot12",
+      "split_path": "processed\\splits\\k16_fewshot_saliency_k8\\seed0_shot12_split.csv",
+      "train_alarm": 12,
+      "val_alarm": 0,
+      "test_alarm": 1,
+      "train_safe": 120,
+      "val_safe": 40,
+      "test_safe": 40
+    }
+  ]
+}

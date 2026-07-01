@@ -1,0 +1,6 @@
+{
+  "model": "rule",
+  "seed": 2,
+  "split": "<REPO_ROOT>\\processed\\splits\\seed2_split.csv",
+  "config": "configs\\paths.yaml"
+}

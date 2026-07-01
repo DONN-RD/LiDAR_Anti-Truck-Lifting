@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{llllllllllllllllllll}
+\toprule
+variant & model & seed & policy & notify\_threshold & stop\_threshold & notification\_alarm\_detected & false\_notifications & notification\_recall & false\_notification\_rate & stop\_alarm\_detected & false\_stops & stop\_recall & false\_stop\_rate & unknown\_alarm\_count & unknown\_safe\_count & unknown\_rate & false\_notification\_upper95 & false\_stop\_upper95 & source\_table \\
+\midrule
+saliency\_k8 & tcn & 0 & single\_default05 & 0.500000000 & 0.500000000 & 13/13 & 18/520 & 1.000000000 & 0.034615385 & 13/13 & 18/520 & 1.000000000 & 0.034615385 & 0 & 0 & 0.000000000 & 0.050900265 & 0.050900265 & reports/tables/table\_k14\_layered\_policy.csv \\
+saliency\_k8 & tcn & 0 & single\_recall1 & 0.911110818 & 0.911110818 & 13/13 & 13/520 & 1.000000000 & 0.025000000 & 13/13 & 13/520 & 1.000000000 & 0.025000000 & 0 & 0 & 0.000000000 & 0.039453924 & 0.039453924 & reports/tables/table\_k14\_layered\_policy.csv \\
+saliency\_k8 & tcn & 0 & single\_k5\_false\_stop & 0.971397400 & 0.971397400 & 11/13 & 9/520 & 0.846153846 & 0.017307692 & 11/13 & 9/520 & 0.846153846 & 0.017307692 & 0 & 0 & 0.000000000 & 0.030007690 & 0.030007690 & reports/tables/table\_k14\_layered\_policy.csv \\
+saliency\_k8 & tcn & 0 & layered\_recall1\_notify\_k5\_stop & 0.911110818 & 0.971397400 & 13/13 & 13/520 & 1.000000000 & 0.025000000 & 11/13 & 9/520 & 0.846153846 & 0.017307692 & 2 & 4 & 0.011257036 & 0.039453924 & 0.030007690 & reports/tables/table\_k14\_layered\_policy.csv \\
+saliency\_k8 & tcn & 0 & single\_best\_ba & 0.885042788 & 0.885042788 & 13/13 & 13/520 & 1.000000000 & 0.025000000 & 13/13 & 13/520 & 1.000000000 & 0.025000000 & 0 & 0 & 0.000000000 & 0.039453924 & 0.039453924 & reports/tables/table\_k14\_layered\_policy.csv \\
+\bottomrule
+\end{tabular}
+\caption{K14 risk-controlled operating policy}
+\label{tab:k14}
+\end{table}

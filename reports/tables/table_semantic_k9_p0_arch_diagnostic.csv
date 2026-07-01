@@ -1,0 +1,6 @@
+run_name,model,mode,epochs,event_weight_table,heldout_event,heldout_score,heldout_detected,false_alarms,test_safe,test_alarm_recall,test_far,test_ba,semantic_macro_f1,semantic_mean_iou,run_dir
+semantic_multitask_atl_aux_loao_00,cnn,semantic_aux,50,,alarm:portatl_alarm_0001,0.08059092611074448,no,1,40,0.0,0.025,0.4875,0.3902687650110074,0.3035967719998808,runs\semantic_multitask_atl_aux_loao_00
+semantic_multitask_atl_aux_loao_hard_weight_00,cnn,semantic_aux,50,processed\splits\semantic_hard_case_event_weights.csv,alarm:portatl_alarm_0001,0.07834926247596741,no,1,40,0.0,0.025,0.4875,0.4427617640437651,0.37082303990885473,runs\semantic_multitask_atl_aux_loao_hard_weight_00
+semantic_multitask_atl_aux_p0_diag_cnn,cnn,semantic_aux,50,,alarm:portatl_alarm_0001,0.22595983743667603,no,1,40,0.0,0.025,0.4875,0.41310545086792855,0.3371578335542803,runs\semantic_multitask_atl_aux_p0_diag_cnn
+semantic_multitask_atl_aux_p0_diag_tcn,tcn,semantic_aux,50,,alarm:portatl_alarm_0001,0.014259791933000088,no,1,40,0.0,0.025,0.4875,0.45199993008246164,0.38171195180323025,runs\semantic_multitask_atl_aux_p0_diag_tcn
+semantic_multitask_atl_aux_p0_diag_transformer,transformer,semantic_aux,50,,alarm:portatl_alarm_0001,0.1441626250743866,no,1,40,0.0,0.025,0.4875,0.3759956431069181,0.28655209513328883,runs\semantic_multitask_atl_aux_p0_diag_transformer

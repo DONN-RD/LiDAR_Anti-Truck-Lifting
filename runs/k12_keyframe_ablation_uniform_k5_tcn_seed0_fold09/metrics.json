@@ -1,0 +1,17 @@
+{
+  "run_dir": "runs\\k12_keyframe_ablation_uniform_k5_tcn_seed0_fold09",
+  "mode": "semantic_aux",
+  "model": "tcn",
+  "device": "cuda",
+  "train_events": 130,
+  "val_events": 42,
+  "train_semantic_events": 39,
+  "val_semantic_events": 8,
+  "semantic_gold_events_total": 63,
+  "best_val_loss": 0.0739102428779006,
+  "best_checkpoint": "runs\\k12_keyframe_ablation_uniform_k5_tcn_seed0_fold09\\best.pt",
+  "semantic_loss_weight": 0.2,
+  "event_weight_table": "",
+  "weighted_train_events": 0,
+  "expected_keyframes": 5
+}

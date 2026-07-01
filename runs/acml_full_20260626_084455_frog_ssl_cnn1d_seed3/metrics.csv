@@ -1,0 +1,2 @@
+threshold,tp,fp,tn,fn,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,auroc,auprc,device,checkpoint,eval_rows
+0.5,0,0,1,1,0.0,0.0,0.5,0.0,1.0,1.0,cuda,<REPO_ROOT>\runs\acml_full_20260626_084455_frog_ssl_cnn1d_seed3\best.pt,2

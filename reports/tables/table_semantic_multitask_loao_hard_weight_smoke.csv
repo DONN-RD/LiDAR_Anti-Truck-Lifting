@@ -1,0 +1,4 @@
+loao_id,heldout_alarm,policy,event_score,semantic_score,semantic_margin_threshold,alarm_detected,false_alarms,test_safe,alarm_recall,safe_false_alarm_rate,balanced_accuracy,semantic_macro_f1,semantic_mean_iou,min_val_alarm_semantic_score,max_val_safe_semantic_score,semantic_val_separable
+00,alarm:portatl_alarm_0001,event_only_default05,0.710177,0.866135,0.884601,yes,40,40,1.000000,1.000000,0.500000,,,0.884601,0.887449,no
+00,alarm:portatl_alarm_0001,semantic_aux_default05,0.710177,0.866135,0.884601,yes,40,40,1.000000,1.000000,0.500000,0.167135,0.118115,0.884601,0.887449,no
+00,alarm:portatl_alarm_0001,semantic_confirm_event05_aux_margin,0.710177,0.866135,0.884601,no,4,40,0.000000,0.100000,0.450000,,,0.884601,0.887449,no

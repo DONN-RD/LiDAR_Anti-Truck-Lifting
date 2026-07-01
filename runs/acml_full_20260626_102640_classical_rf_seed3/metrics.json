@@ -1,0 +1,17 @@
+{
+  "threshold": 0.5,
+  "tp": 2,
+  "fp": 1,
+  "tn": 39,
+  "fn": 1,
+  "alarm_recall": 0.6666666666666666,
+  "safe_false_alarm_rate": 0.025,
+  "balanced_accuracy": 0.8208333333333333,
+  "f1": 0.6666666666666666,
+  "auroc": 0.9750000000000001,
+  "auprc": 0.7555555555555555,
+  "seed": 3,
+  "model": "classical_rf",
+  "split": "<REPO_ROOT>\\processed\\splits\\seed3_split.csv",
+  "eval_rows": 43
+}

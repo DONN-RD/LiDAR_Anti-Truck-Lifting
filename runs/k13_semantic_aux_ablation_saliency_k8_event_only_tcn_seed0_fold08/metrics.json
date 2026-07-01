@@ -1,0 +1,17 @@
+{
+  "run_dir": "runs\\k13_semantic_aux_ablation_saliency_k8_event_only_tcn_seed0_fold08",
+  "mode": "event_only",
+  "model": "tcn",
+  "device": "cuda",
+  "train_events": 130,
+  "val_events": 42,
+  "train_semantic_events": 40,
+  "val_semantic_events": 13,
+  "semantic_gold_events_total": 63,
+  "best_val_loss": 0.016948884663482506,
+  "best_checkpoint": "runs\\k13_semantic_aux_ablation_saliency_k8_event_only_tcn_seed0_fold08\\best.pt",
+  "semantic_loss_weight": 0.0,
+  "event_weight_table": "",
+  "weighted_train_events": 0,
+  "expected_keyframes": 8
+}

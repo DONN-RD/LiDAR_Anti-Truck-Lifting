@@ -1,0 +1,39 @@
+seed_list: [0, 1, 2, 3, 4]
+mode: "full"
+limits:
+  atl_events_per_class: null
+  frog_scans: null
+  max_steps: null
+train:
+  ssl_epochs: 100
+  atl_epochs: 120
+  batch_size: 32
+  window_len: 32
+  num_workers: 2
+  amp: true
+models:
+  - "rule"
+  - "classical_rf"
+  - "cnn1d"
+  - "cnn_tcn"
+  - "cnn_transformer"
+  - "frog_ssl_cnn1d"
+  - "frog_ssl_cnn_tcn"
+  - "frog_ssl_cnn_transformer"
+  - "ours_sem_motion"
+fewshot:
+  alarm_shots: [5, 10, 20, 50, 100, 200]
+ablations:
+  - "no_frog"
+  - "no_temporal"
+  - "no_height"
+  - "no_motion_rule"
+  - "no_weighted_sampler"
+  - "no_augmentation"
+eval:
+  bootstrap: 1000
+  export_figures: true
+deploy:
+  export_onnx: true
+  quantize_int8: true
+  latency_repeats: 1000

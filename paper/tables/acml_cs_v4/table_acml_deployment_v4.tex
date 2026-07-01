@@ -1,0 +1,16 @@
+\begin{table}[t]
+\begin{center}
+\caption{CPU deployment artifact measurements. FP16 is unsupported and is not used for a speed claim.}\label{tab:acml-deployment}
+\scriptsize
+\begin{tabular}{llcccc}
+\toprule
+Artifact & Status & Size MB & p50 ms & p95 ms & Speedup \\
+\midrule
+PyTorch FP32 & measured & 1.172 & 6.279 & 6.876 &  \\
+ONNX FP32 & measured & 1.156 & 1.686 & 4.425 & 3.72x \\
+ONNX FP16 & unsupported &  &  &  &  \\
+ONNX INT8 QLinear & measured & 0.325 & 1.471 & 2.132 & 4.27x \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

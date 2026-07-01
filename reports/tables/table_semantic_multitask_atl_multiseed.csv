@@ -1,0 +1,16 @@
+seed,policy,source,status,events,n_alarm,n_safe,tp,fp,tn,fn,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,auroc,auprc,semantic_accuracy,semantic_macro_f1,semantic_mean_iou
+0,event_only_default05,runs\semantic_multitask_atl_event_only_seed0,ok,43,,,3,0,40,0,1.0,0.0,1.0,1.0,1.0,1.0,,,
+0,semantic_aux_default05,runs\semantic_multitask_atl_aux_seed0,ok,43,,,3,0,40,0,1.0,0.0,1.0,1.0,1.0,1.0,0.8855808080808081,0.5955538454659166,0.5247546639284236
+0,semantic_confirm_event05_aux_margin,runs\semantic_multitask_atl_event_only_seed0;runs\semantic_multitask_atl_aux_seed0,ok,43,3,40,3,0,40,0,1.0,0.0,1.0,1.0,,,,,
+1,event_only_default05,runs\semantic_multitask_atl_event_only_seed1,ok,43,,,3,1,39,0,1.0,0.025,0.9875,0.8571428571428571,1.0,1.0,,,
+1,semantic_aux_default05,runs\semantic_multitask_atl_aux_seed1,ok,43,,,3,0,40,0,1.0,0.0,1.0,1.0,1.0,1.0,0.8106565656565656,0.4621950212655609,0.39655802915157434
+1,semantic_confirm_event05_aux_margin,runs\semantic_multitask_atl_event_only_seed1;runs\semantic_multitask_atl_aux_seed1,ok,43,3,40,2,0,40,1,0.6666666666666666,0.0,0.8333333333333333,0.8,,,,,
+2,event_only_default05,runs\semantic_multitask_atl_event_only_seed2,ok,43,,,3,2,38,0,1.0,0.05,0.975,0.75,0.9916666666666667,0.9166666666666665,,,
+2,semantic_aux_default05,runs\semantic_multitask_atl_aux_seed2,ok,43,,,3,2,38,0,1.0,0.05,0.975,0.75,0.9916666666666667,0.9166666666666665,0.8319270833333333,0.49916167128867445,0.42630477774775105
+2,semantic_confirm_event05_aux_margin,runs\semantic_multitask_atl_event_only_seed2;runs\semantic_multitask_atl_aux_seed2,ok,43,3,40,3,2,38,0,1.0,0.05,0.975,0.7499999999999999,,,,,
+3,event_only_default05,runs\semantic_multitask_atl_event_only_seed3,ok,43,,,3,1,39,0,1.0,0.025,0.9875,0.8571428571428571,1.0,1.0,,,
+3,semantic_aux_default05,runs\semantic_multitask_atl_aux_seed3,ok,43,,,3,1,39,0,1.0,0.025,0.9875,0.8571428571428571,1.0,1.0,0.7777604166666666,0.4705092283755472,0.38772088246571607
+3,semantic_confirm_event05_aux_margin,runs\semantic_multitask_atl_event_only_seed3;runs\semantic_multitask_atl_aux_seed3,ok,43,3,40,3,0,40,0,1.0,0.0,1.0,1.0,,,,,
+4,event_only_default05,runs\semantic_multitask_atl_event_only_seed4,ok,43,,,3,0,40,0,1.0,0.0,1.0,1.0,1.0,1.0,,,
+4,semantic_aux_default05,runs\semantic_multitask_atl_aux_seed4,ok,43,,,3,0,40,0,1.0,0.0,1.0,1.0,1.0,1.0,0.8350694444444444,0.5095078102914472,0.43516311705794003
+4,semantic_confirm_event05_aux_margin,runs\semantic_multitask_atl_event_only_seed4;runs\semantic_multitask_atl_aux_seed4,ok,43,3,40,2,0,40,1,0.6666666666666666,0.0,0.8333333333333333,0.8,,,,,

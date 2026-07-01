@@ -1,0 +1,2 @@
+threshold,tp,fp,tn,fn,alarm_recall,safe_false_alarm_rate,balanced_accuracy,f1,auroc,auprc,seed,model,split,eval_rows
+0.805538,0,0,40,3,0.0,0.0,0.5,0.0,0.9416666666666667,0.5138888888888888,2,rule,<REPO_ROOT>\processed\splits\seed2_split.csv,43

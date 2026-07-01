@@ -1,0 +1,319 @@
+{
+  "run_name": "acml_smoke",
+  "records": [
+    {
+      "name": "rule_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/10_eval_rule_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_rule_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "classical_rf_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/11_train_classical_baseline.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--seed",
+        "0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_classical_rf_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--model",
+        "cnn1d",
+        "--seed",
+        "0",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--run-name",
+        "acml_smoke_cnn1d_seed0",
+        "--max-steps",
+        "20",
+        "--limit-events-per-class",
+        "4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_cnn1d_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn1d_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_smoke_cnn1d_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_cnn1d_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--model",
+        "cnn_tcn",
+        "--seed",
+        "0",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--run-name",
+        "acml_smoke_cnn_tcn_seed0",
+        "--max-steps",
+        "20",
+        "--limit-events-per-class",
+        "4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_cnn_tcn_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_tcn_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_smoke_cnn_tcn_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_cnn_tcn_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--model",
+        "cnn_transformer",
+        "--seed",
+        "0",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--run-name",
+        "acml_smoke_cnn_transformer_seed0",
+        "--max-steps",
+        "20",
+        "--limit-events-per-class",
+        "4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_cnn_transformer_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "cnn_transformer_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_smoke_cnn_transformer_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_cnn_transformer_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--model",
+        "frog_ssl_cnn1d",
+        "--seed",
+        "0",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--run-name",
+        "acml_smoke_frog_ssl_cnn1d_seed0",
+        "--max-steps",
+        "20",
+        "--limit-events-per-class",
+        "4",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_frog_ssl_cnn1d_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn1d_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_smoke_frog_ssl_cnn1d_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_frog_ssl_cnn1d_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--model",
+        "frog_ssl_cnn_tcn",
+        "--seed",
+        "0",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--run-name",
+        "acml_smoke_frog_ssl_cnn_tcn_seed0",
+        "--max-steps",
+        "20",
+        "--limit-events-per-class",
+        "4",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_frog_ssl_cnn_tcn_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_tcn_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_smoke_frog_ssl_cnn_tcn_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_frog_ssl_cnn_tcn_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--model",
+        "frog_ssl_cnn_transformer",
+        "--seed",
+        "0",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--run-name",
+        "acml_smoke_frog_ssl_cnn_transformer_seed0",
+        "--max-steps",
+        "20",
+        "--limit-events-per-class",
+        "4",
+        "--pretrained",
+        "<REPO_ROOT>\\runs\\frog_ssl_smoke\\best.pt"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_frog_ssl_cnn_transformer_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "frog_ssl_cnn_transformer_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_smoke_frog_ssl_cnn_transformer_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_frog_ssl_cnn_transformer_eval_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_train_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/30_train_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--split",
+        "<REPO_ROOT>\\processed\\splits\\seed0_smoke.json",
+        "--model",
+        "ours_sem_motion",
+        "--seed",
+        "0",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--run-name",
+        "acml_smoke_ours_sem_motion_seed0",
+        "--max-steps",
+        "20",
+        "--limit-events-per-class",
+        "4"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_ours_sem_motion_train_seed0.log",
+      "returncode": 0
+    },
+    {
+      "name": "ours_sem_motion_eval_seed0",
+      "command": [
+        "D:\\Anaconda\\envs\\atl_lidar\\python.exe",
+        "scripts/31_eval_atl.py",
+        "--config",
+        "configs\\paths.yaml",
+        "--run-dir",
+        "<REPO_ROOT>\\runs\\acml_smoke_ours_sem_motion_seed0"
+      ],
+      "log": "<REPO_ROOT>\\logs\\40_acml_smoke_ours_sem_motion_eval_seed0.log",
+      "returncode": 0
+    }
+  ]
+}

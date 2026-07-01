@@ -1,0 +1,26 @@
+seed_list: [0]
+mode: "smoke"
+limits:
+  atl_events_per_class: 4
+  frog_scans: 2048
+  max_steps: 20
+train:
+  ssl_epochs: 1
+  atl_epochs: 1
+  batch_size: 8
+  window_len: 16
+  num_workers: 0
+  amp: false
+models:
+  - "rule"
+  - "cnn1d"
+  - "cnn_tcn"
+  - "cnn_transformer"
+  - "frog_ssl_cnn_tcn"
+  - "ours_sem_motion"
+eval:
+  bootstrap: 32
+  export_figures: true
+deploy:
+  export_onnx: true
+  quantize_int8: false
